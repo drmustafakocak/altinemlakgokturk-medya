@@ -47,6 +47,28 @@
    "foto_url": "https://cdnc.re-os.com/property/e02ee00c-7bd0-4ade-8050-ce92ed88da90.jpg"
   },
   {
+   "no": 487630,
+   "durum": "Satılık",
+   "tur": "Daire",
+   "baslik": "Zengin Bahçe'de 5+1 Dubleks",
+   "mahalle": "Göktürk Merkez",
+   "ilce": "Eyüpsultan",
+   "fiyat": 89000000,
+   "oda": "5+1",
+   "brut": null,
+   "net": 285,
+   "kat": "1",
+   "ozellik": "Villa konsepti · Daireye özel asansör",
+   "kiracili": false,
+   "kira_ay": null,
+   "kira_tahmini": false,
+   "foto": "9604642f-df33-4c6c-82ed-35c721c36b34.jpg",
+   "danisman": "Kübra Söğüt",
+   "url": "https://www.altinemlakgokturk.com/tr/ilan/satilik/daire/istanbul/eyupsultan/zengin-bahce-konutlarinda-villa-tadinda-dubleks-487630",
+   "yeni": true,
+   "foto_url": "https://cdnc.re-os.com/property/9604642f-df33-4c6c-82ed-35c721c36b34.jpg"
+  },
+  {
    "no": 487528,
    "durum": "Kiralık",
    "tur": "Daire",
@@ -244,5 +266,18 @@
    "yeni": false,
    "foto_url": "https://cdnc.re-os.com/property/e72bf0d6-8d1b-44db-aeb7-54dc83f73551.png"
   }
- ]
+ ],
+ "manuel_sira": {
+  "Satılık": [
+   487945,
+   484984,
+   478007,
+   487630,
+   488255,
+   487274,
+   485811,
+   484036
+  ],
+  "_not": "Kullanıcı 30.11.2026: 487630 4. sıra, Kiptaş 5., Rami (487415) bu hafta çıkarıldı. Yalnızca bu bülten için; sonraki hafta silinir."
+ }
 }

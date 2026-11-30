@@ -464,7 +464,12 @@ def main():
         tum = [p for p in veri["portfoyler"] if p["durum"] == durum and not haric_mi(p)]
         if not tum:
             continue
-        liste = sec(tum, paylasilanlar, veri["bulten_tarihi"] + durum)
+        manuel = veri.get("manuel_sira", {}).get(durum)   # kullanıcının o haftaya özel seçim/sıra isteği
+        if manuel:
+            bul = {int(p["no"]): p for p in tum}
+            liste = [bul[n] for n in manuel if n in bul]
+        else:
+            liste = sec(tum, paylasilanlar, veri["bulten_tarihi"] + durum)
         k = os.path.join(kok, klasor)
         os.makedirs(k, exist_ok=True)
         sayfalar = [("01_kapak", kapak(durum, liste, veri["hafta"]))]
