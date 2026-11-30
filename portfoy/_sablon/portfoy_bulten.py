@@ -393,8 +393,12 @@ def aciklama(durum, liste, hafta):
         return s
 
     say = lambda t: len(t.encode("utf-16-le")) // 2
-    for seviye in (0, 1, 2):                    # ilan linki yasal zorunluluk: kısaltılan özet, link değil
-        metin = "\n".join(ust + blok(seviye) + alt)
+    for seviye in (0, 1, 2, 3):                 # ilan linki yasal zorunluluk: kısaltılan özet, link değil
+        if seviye == 3:                         # son çare: tekrar eden site satırı ve "kaydırarak" satırı çıkar
+            ust = [x for x in ust if not x.startswith("Kaydırarak")]
+            alt = [x for x in alt if not x.startswith("Diğer tüm portföylerimiz")]
+            alt = [x for i, x in enumerate(alt) if not (x == "" and i > 0 and alt[i - 1] == "")]
+        metin = "\n".join(ust + blok(min(seviye, 2)) + alt)
         if say(metin) <= 2100:
             break
     if say(metin) > 2100:
