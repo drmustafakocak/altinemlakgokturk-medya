@@ -1,6 +1,6 @@
 # Haftalık Portföy Bülteni — görev talimatı (Altın Emlak Göktürk)
 
-> **HESAP KİLİDİ (zorunlu):** Composio'da birden fazla Instagram hesabı bağlı ve varsayılan hesap altinemlakgokturk DEĞİL. Her Instagram aracını `account: "instagram_shlu-ekron"` (alias altinemlakgokturk) ile çağır. Yayından önce aynı account ile `INSTAGRAM_GET_USER_INFO` ("me") çalıştır; username `altinemlakgokturk` ve id `28885078894525477` değilse YAYINLAMA, dur ve kullanıcıya bildir. API çağrılarında ig_user_id = `28885078894525477` (17841479910444886 eski/yanlış kimliktir, kullanma).
+> **HESAP KİLİDİ (zorunlu):** Composio'da birden fazla Instagram hesabı bağlı ve varsayılan hesaba güvenme. Her Instagram aracını `account: "instagram_idic-ladder"` (alias altinemlakgokturk-yeni; 1 Aralık 2026 yeniden bağlantı — eski `instagram_shlu-ekron` bağlantısı geçersiz, kullanma) ile çağır. Yayından önce aynı account ile `INSTAGRAM_GET_USER_INFO` ("me") çalıştır; username `altinemlakgokturk` ve id `28885078894525477` değilse YAYINLAMA, dur ve kullanıcıya bildir. API çağrılarında ig_user_id = `28885078894525477` (17841479910444886 eski/yanlış kimliktir, kullanma).
 
 Bu dosya, her pazartesi çalışan iki zamanlanmış görevin ortak talimatıdır. Kullanıcı Dr. Mustafa Koçak'tır; onunla Türkçe konuş. Talimatı değiştirmek için bu dosyayı güncelle (görev metinleri kısa tutuldu).
 
@@ -11,7 +11,7 @@ altinemlakgokturk.com'daki güncel ilanlardan bülteni yeniden üret, kullanıc�
 - GitHub deposu (public, kanonik kayıt): `drmustafakocak/altinemlakgokturk-medya`. Şablon ve durum dosyaları: `portfoy/_sablon/` (portfoy_bulten.py, site_tara.py, bulut_uret.py, portfoy_veri.json, onceki_bulten.json, kurallar.json, fonts/, logo/, danisman/, foto/).
 - Haftalık durum işareti: `portfoy/_durum/<YYYY-MM-DD>.json` → `{"mod": "bilgisayar"|"bulut", "durum": "hazirlaniyor"|"onay_bekliyor"|"yayinlandi", "saat": "..."}`.
 - Bilgisayardaki klasör (yalnızca bilgisayar modunda): "/Users/mustafkocak/Documents/CLAUDE/Altın Emlak Göktürk" → device_bash'te `cd "$HOME/mnt"/*/` (ad NFD). Bülten kökü `05_PORTFOY_BULTENI/`, arşiv şablonu `05_PORTFOY_BULTENI/_sablon/`.
-- Instagram: Composio, hesap alias `altinemlakgokturk`, ig_user_id `28885078894525477`.
+- Instagram: Composio, hesap account `instagram_idic-ladder`, ig_user_id `28885078894525477`.
 - Ofis telefonu 0532 464 75 19, mail gokturk@altinemlak.com.tr, site altinemlakgokturk.com (script içinde sabit).
 
 ## Kalıcı kurallar
@@ -63,7 +63,7 @@ altinemlakgokturk.com'daki güncel ilanlardan bülteni yeniden üret, kullanıc�
 - Turu bitir, yanıt bekle. Değişiklik istenirse uygula, yeniden üret, tekrar onaya sun; kalıcı istekse kurallar.json'a yaz.
 
 ### 5) Açık onaydan sonra yayınla
-- Composio (COMPOSIO_SEARCH_TOOLS ile instagram araçları; alias altinemlakgokturk). Her seri için sırayla (kapak, portföyler, son kapak) her görsele `INSTAGRAM_POST_IG_USER_MEDIA` {ig_user_id, is_carousel_item: true, ve BİLGİSAYAR modunda `image_url` (raw GitHub, commit hash'li) / BULUT modunda `image_file` {name, mimetype "image/jpeg", s3key}} → hepsi `INSTAGRAM_GET_POST_STATUS` ile FINISHED → `INSTAGRAM_CREATE_CAROUSEL_CONTAINER` {ig_user_id, children: [sıralı id'ler], caption: aciklama} → `INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH` {ig_user_id, creation_id: parent}. Önce SATILIK, ~5 dk sonra KİRALIK. Hatalı görseli yeniden oluştur; düzelmezse dur ve bildir.
+- Composio (COMPOSIO_SEARCH_TOOLS ile instagram araçları; account instagram_idic-ladder). Her seri için sırayla (kapak, portföyler, son kapak) her görsele `INSTAGRAM_POST_IG_USER_MEDIA` {ig_user_id, is_carousel_item: true, ve BİLGİSAYAR modunda `image_url` (raw GitHub, commit hash'li) / BULUT modunda `image_file` {name, mimetype "image/jpeg", s3key}} → hepsi `INSTAGRAM_GET_POST_STATUS` ile FINISHED → `INSTAGRAM_CREATE_CAROUSEL_CONTAINER` {ig_user_id, children: [sıralı id'ler], caption: aciklama} → `INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH` {ig_user_id, creation_id: parent}. Önce SATILIK, ~5 dk sonra KİRALIK. Hatalı görseli yeniden oluştur; düzelmezse dur ve bildir.
 - `INSTAGRAM_GET_IG_MEDIA` ile permalink'leri al.
 - onceki_bulten.json: `yayin_tarihi` = T; `son_bulten_nolar` = bu haftaki portfoy_veri.json'daki tüm no'lar; `paylasilanlar` = önceki ∪ yayınlanan serilerin secim no'ları. İşaret `"durum": "yayinlandi"`. Commit + push (bilgisayar modunda `_sablon/` kopyasını da güncelle).
 - SendUserMessage: post linkleri. PushNotification: "Portföy bülteni yayında: X satılık, Y kiralık".

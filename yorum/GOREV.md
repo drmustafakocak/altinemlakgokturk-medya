@@ -1,6 +1,6 @@
 # Haftanın Yorumu — görev talimatı (bulut)
 
-> **HESAP KİLİDİ (zorunlu):** Composio'da birden fazla Instagram hesabı bağlı ve varsayılan hesap altinemlakgokturk DEĞİL. Her Instagram aracını `account: "instagram_shlu-ekron"` (alias altinemlakgokturk) ile çağır. Yayından önce aynı account ile `INSTAGRAM_GET_USER_INFO` ("me") çalıştır; username `altinemlakgokturk` ve id `28885078894525477` değilse YAYINLAMA, dur ve kullanıcıya bildir. API çağrılarında ig_user_id = `28885078894525477` (17841479910444886 eski/yanlış kimliktir, kullanma).
+> **HESAP KİLİDİ (zorunlu):** Composio'da birden fazla Instagram hesabı bağlı ve varsayılan hesaba güvenme. Her Instagram aracını `account: "instagram_idic-ladder"` (alias altinemlakgokturk-yeni; 1 Aralık 2026 yeniden bağlantı — eski `instagram_shlu-ekron` bağlantısı geçersiz, kullanma) ile çağır. Yayından önce aynı account ile `INSTAGRAM_GET_USER_INFO` ("me") çalıştır; username `altinemlakgokturk` ve id `28885078894525477` değilse YAYINLAMA, dur ve kullanıcıya bildir. API çağrılarında ig_user_id = `28885078894525477` (17841479910444886 eski/yanlış kimliktir, kullanma).
 
 Bu görev bulutta çalışır; MacBook'un açık olması GEREKMEZ. Tek kaynak bu depodur:
 `drmustafakocak/altinemlakgokturk-medya/yorum/`. Kullanıcıyla (Dr. Mustafa Koçak) Türkçe konuş; onayı telefondan verir.
@@ -26,7 +26,7 @@ Uygun yorum varsa post + hikâye üret, iki görsele Read ile bak, depoya commit
 
 ## ADIM 3 — Yayın (yalnızca onaylı içerik)
 Görsel URL'si: `https://raw.githubusercontent.com/drmustafakocak/altinemlakgokturk-medya/main/yorum/<tarih>/yorum-post.png`
-Composio Instagram (alias "altinemlakgokturk") ile aciklama.md'deki Instagram açıklamasıyla tek görselli post yayınla: INSTAGRAM_POST_IG_USER_MEDIA → INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH. Hikâyeyi de dene; araç desteklemiyorsa yorum-story.png'yi kullanıcıya gönder, elle paylaşmasını iste.
+Composio Instagram (account "instagram_idic-ladder") ile aciklama.md'deki Instagram açıklamasıyla tek görselli post yayınla: INSTAGRAM_POST_IG_USER_MEDIA → INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH. Hikâyeyi de dene; araç desteklemiyorsa yorum-story.png'yi kullanıcıya gönder, elle paylaşmasını iste.
 Yayından sonra geçmişi "Paylaşıldı (tarih)" olarak güncelle, depoya push et, permalink'i kullanıcıya bildir.
 
 ## İsteğe bağlı — bilgisayar kopyası

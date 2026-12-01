@@ -1,6 +1,6 @@
 # Cumartesi Bilgilendirme Serisi — görev talimatı (Altın Emlak Göktürk)
 
-> **HESAP KİLİDİ (zorunlu):** Composio'da birden fazla Instagram hesabı bağlı ve varsayılan hesap altinemlakgokturk DEĞİL. Her Instagram aracını `account: "instagram_shlu-ekron"` (alias altinemlakgokturk) ile çağır. Yayından önce aynı account ile `INSTAGRAM_GET_USER_INFO` ("me") çalıştır; username `altinemlakgokturk` ve id `28885078894525477` değilse YAYINLAMA, dur ve kullanıcıya bildir. API çağrılarında ig_user_id = `28885078894525477` (17841479910444886 eski/yanlış kimliktir, kullanma).
+> **HESAP KİLİDİ (zorunlu):** Composio'da birden fazla Instagram hesabı bağlı ve varsayılan hesaba güvenme. Her Instagram aracını `account: "instagram_idic-ladder"` (alias altinemlakgokturk-yeni; 1 Aralık 2026 yeniden bağlantı — eski `instagram_shlu-ekron` bağlantısı geçersiz, kullanma) ile çağır. Yayından önce aynı account ile `INSTAGRAM_GET_USER_INFO` ("me") çalıştır; username `altinemlakgokturk` ve id `28885078894525477` değilse YAYINLAMA, dur ve kullanıcıya bildir. API çağrılarında ig_user_id = `28885078894525477` (17841479910444886 eski/yanlış kimliktir, kullanma).
 
 Bu dosya üç zamanlanmış görevin (Perşembe / Cuma / Cumartesi) ortak talimatıdır. Kullanıcı Dr. Mustafa Koçak; onunla Türkçe konuş. Kalıcı bir istek gelirse bu dosyayı güncelle.
 
@@ -21,7 +21,7 @@ Her hafta Cumartesi 10:00'da altinemlakgokturk Instagram hesabında 1 bilgilendi
   - Haftalık klasör: `bilgilendirme/<CUMARTESİ YYYY-AA-GG>/` → `icerik.json`, `durum.json`, `oneriler.json`, `instagram_jpg/*.jpg`, `reels.mp4` (varsa)
 - `durum.json`: `{"asama": "konu_onerildi" | "konu_secildi" | "taslak_onay_bekliyor" | "onaylandi" | "yayinlandi" | "atlandi", "konu": "...", "format": "carousel"|"reels", "not": "...", "permalink": "..."}`
 - Bilgisayardaki klasör (erişilebilirse): `/Users/mustafkocak/Documents/CLAUDE/Altın Emlak Göktürk/04_ICERIKLER/Cumartesi Bilgilendirme/<YYYY-AA-GG> - <kısa konu>/` (PNG'ler, story.png, aciklama.txt, reels.mp4). Bilgisayar kapalıysa atla; depo yeterli.
-- Instagram: Composio, alias `altinemlakgokturk`. ig_user_id'yi her seferinde `INSTAGRAM_GET_USER_INFO` ("me") ile al.
+- Instagram: Composio, account `instagram_idic-ladder`. ig_user_id'yi her seferinde `INSTAGRAM_GET_USER_INFO` ("me") ile al.
 - Ofis tel 0532 464 75 19, mail gokturk@altinemlak.com.tr, site altinemlakgokturk.com (şablonda sabit).
 - Başlangıç: `add_repo("drmustafakocak","altinemlakgokturk-medya", access "push")`, `git clone --depth 1 https://github.com/drmustafakocak/altinemlakgokturk-medya /home/claude/medya` (uzun zaman aşımı). Commit: user.name drmustafakocak; oturumun git ek satırlarını ekle; `git -c push.negotiate=true push`.
 

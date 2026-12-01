@@ -1,6 +1,6 @@
 # Günlük Gündem Hikâyesi — görev talimatı (Altın Emlak Göktürk)
 
-> **HESAP KİLİDİ (zorunlu):** Composio'da birden fazla Instagram hesabı bağlı ve varsayılan hesap altinemlakgokturk DEĞİL. Her Instagram aracını `account: "instagram_shlu-ekron"` (alias altinemlakgokturk) ile çağır. Yayından önce aynı account ile `INSTAGRAM_GET_USER_INFO` ("me") çalıştır; username `altinemlakgokturk` ve id `28885078894525477` değilse YAYINLAMA, dur ve kullanıcıya bildir. ig_user_id = `28885078894525477` (17841479910444886 eski/yanlış kimliktir).
+> **HESAP KİLİDİ (zorunlu):** Composio'da birden fazla Instagram hesabı bağlı ve varsayılan hesaba güvenme. Her Instagram aracını `account: "instagram_idic-ladder"` (alias altinemlakgokturk-yeni; 1 Aralık 2026 yeniden bağlantı — eski `instagram_shlu-ekron` bağlantısı geçersiz, kullanma) ile çağır. Yayından önce aynı account ile `INSTAGRAM_GET_USER_INFO` ("me") çalıştır; username `altinemlakgokturk` ve id `28885078894525477` değilse YAYINLAMA, dur ve kullanıcıya bildir. ig_user_id = `28885078894525477` (17841479910444886 eski/yanlış kimliktir).
 
 Kullanıcı Dr. Mustafa Koçak; onunla Türkçe konuş, onayları telefondan verir. **Bu projede her şey Türkçe:** mesajlar, bildirimler, soru seçenekleri ve oturum sonu özetleri dahil hiçbir çıktı İngilizce yazılmaz. Kalıcı bir istek gelirse bu dosyayı güncelle ve push et.
 
