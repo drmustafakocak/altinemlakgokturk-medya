@@ -1,44 +1,50 @@
 {
   "cumartesi": "2026-12-05",
-  "hazirlanma": "2026-12-03 (Perşembe görevi)",
+  "hazirlanma": "2026-12-03 (Perşembe görevi, 2. tur)",
   "oneriler": [
     {
       "sira": 1,
-      "baslik": "Aralık 2026 kira artış sınırı %31,13: Yenilenen kiranızı nasıl hesaplarsınız?",
-      "kategori": "Mal sahibi–kiracı",
-      "neden_simdi": "TÜİK 3 Aralık 2026'da Kasım enflasyonunu açıkladı (aylık %1,11, yıllık %30,08). TÜFE 12 aylık ortalama değişimi %31,13; Aralık'ta yenilenen konut ve çatılı işyeri kiralarında (TBK 344) yasal üst sınır bu oran (Kasım'da %31,23 idi). Aralık boyunca yenilenen tüm sözleşmeleri doğrudan ilgilendiriyor.",
-      "format": "reels",
+      "baslik": "Ev almadan önce tapuya bakın: e-Devlet'te şerh, ipotek ve 'riskli yapı' kaydı nasıl kontrol edilir?",
+      "kategori": "Genel",
+      "neden_simdi": "Kalıcı değeri yüksek 'nasıl yapılır' konusu; yıl sonu alım-satım yoğunluğu. Alıcının en sık atladığı adımlar: tapudaki şerh/beyan/ipotek kayıtları, riskli yapı şerhi (6306), iskân durumu. Kayıt olmamasının binanın güvenli olduğu anlamına gelmediği vurgulanacak.",
+      "format": "carousel",
       "kaynaklar": [
-        "https://www.takvim.com.tr/ekonomi/2026/12/03/aralik-ayi-kira-artis-orani-belli-oldu",
-        "https://www.ilgazetesi.com.tr/enflasyonda-konut-ve-ulastirma-one-cikti-kasim-verileri-aciklandi-337498h.htm"
+        "https://turkiye.gov.tr/tapu-ve-kadastro-genel-mudurlugu",
+        "https://www.timeturk.com/e-devletten-binam-riskli-mi-adim-adim-sorgulama-rehberi",
+        "https://www.yeniasir.com.tr/yasam/2026/10/08/binaniz-saglam-mi-e-devletteki-bu-detaya-bakin-o-kod-her-seyi-gosteriyor"
       ],
-      "dogrulanacak": "TÜİK bülteninden (data.tuik.gov.tr) %31,13 teyidi; 5 yılı dolan kiralarda (TBK 344/3) hakim tespiti istisnası; 6 aydan kısa kiraların kapsam dışı olduğu (TBK 339). Hesap örnekleri yalnızca oran × tutar olarak verilecek."
+      "dogrulanacak": "Başkasının taşınmazının e-Devlet'ten sorgulanabilirliği (yalnızca malik/yetkilendirme); alıcının tapu kaydını nasıl görebileceği (satıcının paylaşması / TKGM); iskân sorgulamanın resmî yolu (belediye / e-Devlet Yapı Kullanma İzin Belgesi sorgulama)."
     },
     {
       "sira": 2,
-      "baslik": "%27,83 yeniden değerleme Resmî Gazete'de: 2027'de emlak vergisi, tapu harcı ve kira istisnasında neler değişiyor?",
-      "kategori": "Vergi/Finans",
-      "neden_simdi": "Oran 24 Kasım 2026 Resmî Gazete'de yayımlandı, yeni tutarlar 1 Ocak 2027'de geçerli. Yıl sonu tapu işlemi planlayanlar için 31 Aralık öncesi/sonrası farkı gündemde. Not: 74.141 TL kira istisnası ve 191.745 TL GMSİ istisnası haberlerde 'bekleniyor' olarak geçiyor (henüz tebliğle kesinleşmemiş); emlak vergisi/tapu harcı rakamları örnek hesap.",
+      "baslik": "Kira depozitosu: Yasal sınır kaç ay, nereye yatırılır, çıkışta nasıl geri alınır?",
+      "kategori": "Mal sahibi–kiracı",
+      "neden_simdi": "Kalıcı değeri yüksek, ev sahibi ve kiracının en çok anlaşmazlık yaşadığı konulardan. TBK m.342: konut ve çatılı işyerinde güvence en fazla 3 aylık kira; para/kıymetli evrak ise vadeli tasarruf hesabına/bankaya yatırılır; banka ancak iki tarafın rızası, kesinleşmiş icra takibi veya mahkeme kararıyla öder; kira bitiminden sonra 3 ay içinde dava/takip yoksa kiracının istemi üzerine iade edilir.",
       "format": "carousel",
       "kaynaklar": [
-        "https://www.yenibakishaber.com/resmi-gazetede-yayimlandi-2027-yilinda-uygulanacak-vergi-harc-ve-istisna-tutarlari-ne-kadar",
-        "https://www.hisse.net/haber/emlak-vergisi-ve-tapu-harcinda-2027-tarifesi-belli-oldu-109099",
-        "https://www.cnbce.com/haberler/2027-kira-gelir-vergisi-istisnasi-ne-kadar-olacak-yeni-tutar-belli-oldu-h40907"
+        "https://bilalalyar.av.tr/kiraci-depozito-guvence-bedeli-iadesi-tbk-342-2026/",
+        "https://www.hukukihaber.net/kira-sozlesmesinde-depozito-iadesi-ev-sahibi-vermezse-ne-yapilir"
       ],
-      "dogrulanacak": "VUK Genel Tebliği sıra no ve RG metni; emlak vergisinde 'yarısı' kuralının 2027'de sona erdiği iddiası (tek kaynak: hisse.net); GİB'in kesin 2027 istisna tutarları; değerli konut vergisi 2027 alt sınırı (kaynak bulunamadı)."
+      "dogrulanacak": "TBK m.342 metni (mevzuat.gov.tr) birebir; uygulamada elden alınan depozitonun durumu ve kesinti yapılabilecek haller (kaynaklardan, hukukçu görüşü olarak)."
     },
     {
       "sira": 3,
-      "baslik": "BDDK'dan yeni karar: İki ve daha fazla konutu olanların konut kredisi limiti %75 azaltılıyor",
-      "kategori": "Vergi/Finans",
-      "neden_simdi": "BDDK Kurulu 19 Kasım 2026'da kararı aldı (haberler 20 Kasım). Kendisi, eşi veya 18 yaş altı çocukları ile en az iki konutu olanlarda kredi/değer oranı %75 azaltılarak uygulanacak; %50 ve altı hisseli tapular sayılmıyor (ikiden fazla hisseli tapuda bu muafiyet yok); 6306 kapsamında yıkılan/yıkım kararlı riskli yapılardan biri dikkate alınmıyor. Yatırım amaçlı alıcıları doğrudan etkiliyor.",
-      "format": "carousel",
+      "baslik": "Kışa girerken evde 5 kontrol: Kombi bakımı, baca, havalandırma ve karbonmonoksit",
+      "kategori": "Teknik",
+      "neden_simdi": "Aralık, ısınma sezonunun yoğunlaştığı dönem; dağıtım şirketlerinin (İGDAŞ vb.) her yıl yaptığı kombi/baca bakımı ve havalandırma uyarıları. Ev sahibi ve kiracıların ortak gündemi; site sakinlerine pratik bilgi.",
+      "format": "reels",
       "kaynaklar": [
-        "https://www.foreks.com/haber/detay/6b003eaf333e6b7995ff4f43/FRKS/tr/bddk-konut-kredilerine-iliskin-duzenleme-yapti-20-11-26/",
-        "https://www.diken.com.tr/bddk-konut-kredisi-deger-oranlarinda-duzenlemeye-gitti/"
+        "https://www.ntv.com.tr/turkiye/igdastan-kombi-ve-baca-temizligi-uyarisi,pCX00I7xNkKwLkMSf8lj2w",
+        "https://www.ekonomim.com/ekonomi/kombi-ve-isitma-cihazlarina-duzenli-bakim-oneriliyor-haberi-845183"
       ],
-      "dogrulanacak": "BDDK sitesindeki karar metni, karar sayısı (alomaliye özetinde 11604, teyitsiz) ve yürürlük tarihi; 29.01.2026 tarihli 11364 sayılı karardaki değer dilimlerine göre azami oranlar."
+      "dogrulanacak": "İGDAŞ'ın resmî güvenlik önerileri (igdas.istanbul); haberlerdeki '%30 tasarruf' gibi rakamlar doğrulanmadıkça kullanılmayacak; kombi bakımında kiracı/ev sahibi sorumluluğu yorumu yapılmayacak."
     }
   ],
-  "elenenler": "DASK poliçe devrinin kalkması (geçen haftaki öneri; Resmî Gazete tarihi hâlâ net değil); Göktürk–Kemerburgaz ulaşım/proje (bu hafta yeni ve doğrulanabilir gelişme bulunamadı); kentsel dönüşüm (son 10 günde yeni resmî düzenleme bulunamadı); Yargıtay tahliye taahhüdü kararı (Temmuz 2026, güncel değil)."
+  "elenenler": "DASK poliçe devrinin kalkması (geçen haftaki öneri; Resmî Gazete tarihi hâlâ net değil); Göktürk–Kemerburgaz ulaşım/proje (bu hafta yeni ve doğrulanabilir gelişme bulunamadı); kentsel dönüşüm (son 10 günde yeni resmî düzenleme bulunamadı); Yargıtay tahliye taahhüdü kararı (Temmuz 2026, güncel değil). | 2. tur: Enerji kimlik belgesi (16 Mayıs 2026 RG düzenlemesi yalnızca 1 Ocak 2027 sonrası ruhsatlı ≥10.000 m² binaları kapsıyor; satış/kiralama şartı resmî kaynaktan doğrulanamadı).",
+  "reddedilen_ilk_tur": [
+    "Aralık 2026 kira artış sınırı %31,13: Yenilenen kiranızı nasıl hesaplarsınız?",
+    "%27,83 yeniden değerleme Resmî Gazete'de: 2027'de emlak vergisi, tapu harcı ve kira istisnasında neler değişiyor?",
+    "BDDK'dan yeni karar: İki ve daha fazla konutu olanların konut kredisi limiti %75 azaltılıyor"
+  ],
+  "not": "Kullanıcı ilk 3 öneriyi (kira artış oranı, yeniden değerleme, BDDK) reddetti; haber yerine kalıcı bilgilendirici konu istedi. Yeni 3 öneri aşağıda."
 }
