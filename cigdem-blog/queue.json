@@ -1,0 +1,8 @@
+{
+ "commands": [
+  {
+   "payload": "{\"action\": \"draft\", \"body_file\": \"bq-test-taslak.html\", \"body_sha\": \"e0852fb406234b3f2a3e08bae575d0a0462a1d30576d4e4c579b99fbdbda55ac\", \"category\": \"Test\", \"cover_alt\": \"Test\", \"cover_file\": \"bq-test-taslak.webp\", \"excerpt\": \"Test\", \"id\": \"20261204-150534-draft-bq-test-taslak\", \"meta_description\": \"Test\", \"meta_title\": \"Test\", \"slug\": \"bq-test-taslak\", \"title\": \"TEST – Blog kuyruğu denemesi (silinecek)\"}",
+   "sig": "5c98d2e92a615937bb951d2b582cc868fd29d6e7a71d2f1092e5299f79f83bb2"
+  }
+ ]
+}
