@@ -1,17 +1,24 @@
 {
  "aciklama": "son_bulten_nolar: son bültene giren ilanlar ('yeni' etiketi bu listede olmayan, sitede yeni görülen ilanlara verilir). paylasilanlar: Instagram'da en az bir kez PAYLAŞILMIŞ tüm portföy no'ları (birikimli); seçimde hiç paylaşılmamışlar önceliklidir. Her yayından sonra güncellenir.",
- "yayin_tarihi": "2026-11-30",
+ "yayin_tarihi": "2026-12-07",
  "son_bulten_nolar": [
-  488255,
-  487945,
-  487630,
+  488630,
+  488636,
+  487274,
+  488486,
+  488483,
   487528,
+  488297,
+  488459,
+  488456,
+  488255,
+  487630,
+  487945,
   484984,
   487415,
   478007,
   484036,
   487107,
-  487274,
   485811,
   484595
  ],
@@ -29,6 +36,13 @@
   484595,
   484036,
   478007,
-  467387
+  467387,
+  488486,
+  488483,
+  488456,
+  488297,
+  488636,
+  488630,
+  488459
  ]
 }
