@@ -1,0 +1,8 @@
+{
+ "commands": [
+  {
+   "payload": "{\"action\": \"draft\", \"body_file\": \"yeni-yil-kararlari-neden-tutmaz.html\", \"body_sha\": \"aff9bf54a23870ab81299ff769cc6686c90c1a15ee351b22e0cbc298945a48f6\", \"category\": \"Değişim\", \"cover_alt\": \"Krem zemin üzerinde 'Karar yeni olabilir. Ama onu uygulayan yine eski sen mi?' yazan Çiğdemle Koçluk blog kapağı\", \"cover_file\": \"yeni-yil-kararlari-neden-tutmaz.webp\", \"excerpt\": \"Her ocak aynı liste, her şubat aynı sessizlik. Belki sorun iraden değil; kararı uygulamaya çalışan kişi hâlâ eski sen.\", \"id\": \"20261207-105314-draft-yeni-yil-kararlari-neden-tutmaz\", \"meta_description\": \"Her ocak aynı liste, her şubat aynı sessizlik. Yeni yıl kararları neden tutmaz, sorun gerçekten irade mi? Bu yıl kararına listeyi yazan kişiden başla.\", \"meta_title\": \"Yeni Yıl Kararları Neden Tutmaz? | Çiğdemle Koçluk\", \"slug\": \"yeni-yil-kararlari-neden-tutmaz\", \"title\": \"Yeni yıl kararları neden tutmaz? Belki sorun irade değil\"}",
+   "sig": "309b35de6f7505942b5f71f1e7d31d6e6c0c79a25d59b19356aaba753f5edb28"
+  }
+ ]
+}
