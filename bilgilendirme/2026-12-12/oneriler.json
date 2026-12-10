@@ -1,0 +1,47 @@
+{
+  "cumartesi": "2026-12-12",
+  "hazirlanma": "2026-12-10 (Perşembe görevi)",
+  "oneriler": [
+    {
+      "sira": 1,
+      "baslik": "Ev almadan önce tapuya bakın: Şerh, ipotek, beyan ve 'riskli yapı' kaydı nasıl kontrol edilir?",
+      "kategori": "Genel",
+      "neden_simdi": "Kalıcı değeri yüksek 'nasıl yapılır' konusu (geçen hafta kalıcı konu tercihi doğrultusunda). Yıl sonu alım-satım yoğunluğu: haberlere göre 1 Ocak 2027'den itibaren emlak vergisi değerinde yeniden değerleme oranının tamamı (%27,83) uygulanacağı için tapu masrafları da artabilecek; işlemini yılbaşından önce yapmak isteyen alıcıların kontrol adımlarını atlamaması önemli. Not: Şubat 2026'daki 6306 yönetmelik değişikliğiyle 'riskli yapı' şerhinin yerine '6306 kapsamında' notu düşüldüğü haberleri var; Cuma görevi teyit etmeli.",
+      "format": "carousel",
+      "kaynaklar": [
+        "https://turkiye.gov.tr/tapu-ve-kadastro-genel-mudurlugu",
+        "https://www.hisse.net/haber/emlak-vergisi-ve-tapu-harcinda-2027-tarifesi-belli-oldu-109099",
+        "https://www.karar.com/guncel-haberler/kentsel-donusumde-15-gun-kurali-karara-katilmayanin-arsasini-devlet-2027264"
+      ],
+      "dogrulanacak": "Alıcının başkasına ait taşınmazın tapu kaydını nasıl görebileceği (satıcının e-Devlet'ten paylaşması / TKGM, Web Tapu); iskân sorgulamanın resmî yolu; 6306 kapsamındaki tapu notu değişikliği (4 Şubat 2026 RG); 2027 tapu harcı/emlak vergisi değeri değişikliği resmî metinden (haber örnekleri kullanılmayacak)."
+    },
+    {
+      "sira": 2,
+      "baslik": "İstanbul'da 'Yarısı Bizden' 2027 sonuna uzatıldı: Kimler yararlanabilir, başvuru nasıl yapılır?",
+      "kategori": "Göktürk–Kemerburgaz ve çevresi",
+      "neden_simdi": "Kampanyanın ilk takvimi 31 Aralık 2026'da bitiyordu; AA'nın 20 Ekim 2026 haberine göre süre Resmî Gazete'de yayımlanan kararla 31 Aralık 2027'ye uzatıldı. Yıl sonu yaklaşırken 'bitiyor mu?' sorusu gündemde. Göktürk–Kemerburgaz İstanbul'da olduğu için riskli yapı sahipleri için doğrudan ilgili. Haberlerdeki destek: konutta 875 bin TL hibe + 875 bin TL kredi + 125 bin TL taşınma desteği.",
+      "format": "carousel",
+      "kaynaklar": [
+        "https://www.foreks.com/haber/detay/6ad70cfab804e1686a4860d8/AA/tr/yarisi-bizden-desteginin-suresi-31-aralik-2027-ye-kadar-uzatildi-20-10-26/",
+        "https://www.alomaliye.com/2026/10/20/istanbulda-yarisi-bizden-destegi-2027ye-uzatildi/",
+        "https://www.milligazete.com.tr/yarisi-bizden-kampanyasi-2026-basvurulari-suruyor-mu-2027ye-uzatildi-m"
+      ],
+      "dogrulanacak": "Resmî Gazete'deki Cumhurbaşkanı Kararı'nın tarih/sayısı ve metni; destek tutarlarının güncel olup olmadığı; uygunluk şartları (6306 kapsamında riskli yapı, 1,5 kat sınırı vb.) ve başvuru yolu (ilçe belediyesi / Bakanlık) resmî kaynaktan (csb.gov.tr). Riskli yapı tespiti sonrası süreçte 15 gün kuralı (Şubat 2026) gibi ayrıntılar ancak resmî metinden doğrulanırsa eklenir."
+    },
+    {
+      "sira": 3,
+      "baslik": "Kira depozitosu: Yasal sınır kaç ay, nereye yatırılır, çıkışta nasıl geri alınır?",
+      "kategori": "Mal sahibi–kiracı",
+      "neden_simdi": "Kalıcı değeri yüksek; ev sahibi ile kiracı arasında en sık anlaşmazlık çıkan konulardan. TBK m.342: konut ve çatılı işyerinde güvence en fazla 3 aylık kira; para ise vadeli tasarruf hesabına yatırılır, banka ancak iki tarafın rızası veya kesinleşmiş icra takibi/mahkeme kararıyla geri verir; kira bitiminden sonra 3 ay içinde dava/takip açılmazsa kiracının istemiyle iade edilir. 'Biliyor muydunuz' türü tek mesaj Reels'e uygun.",
+      "format": "reels",
+      "kaynaklar": [
+        "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+        "https://bilalalyar.av.tr/kiraci-depozito-guvence-bedeli-iadesi-tbk-342-2026/",
+        "https://www.hukukihaber.net/kira-sozlesmesinde-depozito-iadesi-ev-sahibi-vermezse-ne-yapilir"
+      ],
+      "dogrulanacak": "TBK m.342 metni mevzuat.gov.tr'den birebir; elden alınan depozito ve kesinti yapılabilecek haller yalnızca hukukçu görüşü olarak, kesin kural gibi sunulmadan."
+    }
+  ],
+  "elenenler": "Konut kiralama 'bildirim zorunluluğu yasalaştı' haberleri (8 Aralık 2026; kanun no, RG tarihi, yürürlük ve yetkili kurum yok, turizm amaçlı kiralama haberleriyle karışık — doğrulanamadı); 2027 emlak vergisi/tapu harcı tam oran haberi (geçen hafta benzer yeniden değerleme konusu reddedildi; 1. önerinin 'neden şimdi' kısmına bağlam olarak alındı); kentsel dönüşüm 15 gün kuralı (Şubat 2026, güncel değil); Yargıtay tahliye taahhüdü / çekilmezlik kararları (Mart–Temmuz 2026, güncel değil, haber başlıkları metinle çelişkili); 2027 Yıllık Programı kentsel dönüşüm planı (henüz düzenleme yok); 4 Aralık 2026 RG TOKİ sosyal konut tahsis yönetmeliği (bölge kitlesi için dar kapsamlı); Göktürk–Kemerburgaz ulaşım/proje (son 10 günde doğrulanabilir yeni gelişme bulunamadı); Aralık kira artış oranı %31,13 (geçen hafta reddedildi).",
+  "not": "Son yayınlar: 21.11 Hukuki, 28.11 Mal sahibi–kiracı; 05.12 atlandı. Önerilerin hiçbiri gecmis.json'da son 8 haftada yok. Önceki hafta kalıcı konu tercih edildiği için 1. ve 3. öneri kalıcı nitelikte."
+}
