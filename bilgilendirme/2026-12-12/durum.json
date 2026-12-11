@@ -2,6 +2,6 @@
   "asama": "taslak_onay_bekliyor",
   "konu": "Ev almadan önce tapuya bakın: Şerh, ipotek, beyan ve 6306 notu nasıl kontrol edilir?",
   "format": "reels",
-  "not": "11.12.2026 v2: Kullanıcı geri bildirimiyle ses yeniden üretildi (HeyGen, Dr. Mustafa Koçak sesi, ton Excited; 60 sn). Metin düzeltmeleri kullanıcı onaylı: 4. madde tırnaksız soru, kapanış \"Altın Emlak Göktürk olarak, ...\". Altyazı whisper.cpp (base) kelime zamanları + sessizlik parçalarıyla hizalandı (kelimeler.json). Klipler depoda değil; bilgisayarda klipler/. Yayın onayı bekleniyor. | 11.12 22:20 revizyon sürüyor: 3. madde cümlesi HeyGen ile yeniden üretildi ve bilgisayarda seslendirme3.mp3 olarak birleştirildi (kelimeler3.json). 3. ve 4. madde klipleri değişecek (aday Pexels: 7817202, 7646610 | 36796001, 39204540). Bilgisayar bağlantısı koptu.",
+  "not": "11.12.2026 v3: Geri bildirimle düzeltildi — 3. madde cümlesi HeyGen ile yeniden üretilip kayda eklendi (\"aile konutu şerhi,\" kesintisiz), ipotek sahnesi Pexels 31679132 (maket evler/anahtar/para), 6306 sahnesi Pexels 36796001 (sabit dron). Altyazı whisper + DP hizalama. reels.mp4 62,3 sn. Yayın onayı bekleniyor.",
   "permalink": null
 }

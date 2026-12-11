@@ -216,17 +216,43 @@ def hizala(pars, kel_json, segs):
             if d < ed:
                 en, ed = j, d
         return en
-    atama = [parca_bul((x + y) / 2) for x, y in zip(bas, son)]
-    for i in range(1, len(atama)):  # sıra bozulmasın
-        atama[i] = max(atama[i], atama[i - 1])
-    # parça sınırları çoğunlukla noktalama sonrasına düşer: bir kelime kaymışsa düzelt
+    # kelimeleri konuşma parçalarına DP ile ata: whisper zamanına yakınlık + noktalama sınırı + süre uyumu
+    import math
+    merk = [(x + y) / 2 for x, y in zip(bas, son)]
+    W = [agirlik(w[1]) for w in words]
     nok = [bool(re.search(r"[.,;:?!]\W*$", w[0])) for w in words]
-    for i in range(1, len(words)):
-        if atama[i] != atama[i - 1] and not nok[i - 1]:
-            if i >= 2 and nok[i - 2] and atama[i - 2] == atama[i - 1]:
-                atama[i - 1] = atama[i]
-            elif nok[i]:
-                atama[i] = atama[i - 1]
+    hiz = sum(b - a for a, b in segs) / sum(W)
+    n, m = len(words), len(segs)
+    pre = [0.0]
+    for x in W:
+        pre.append(pre[-1] + x)
+    INF = float("inf")
+    D = [[INF] * (n + 1) for _ in range(m + 1)]; G = [[0] * (n + 1) for _ in range(m + 1)]
+    D[0][0] = 0.0
+    for j in range(1, m + 1):
+        a, b = segs[j - 1]; dur = b - a
+        for e in range(0, n + 1):
+            for st in range(max(0, e - 40), e + 1):
+                if D[j - 1][st] == INF:
+                    continue
+                if st == e:  # boş parça (nefes/klik olabilir)
+                    c = 0.0 if dur < 0.25 else 3.0 + 4 * dur
+                else:
+                    beklenen = (pre[e] - pre[st]) * hiz
+                    c = 2.0 * math.log(dur / beklenen) ** 2
+                    c += sum(max(0, a - merk[i], merk[i] - b) for i in range(st, e)) * 1.5
+                    if e < n and not nok[e - 1]:
+                        c += 1.2
+                v = D[j - 1][st] + c
+                if v < D[j][e]:
+                    D[j][e] = v; G[j][e] = st
+    atama = [0] * n
+    e = n
+    for j in range(m, 0, -1):
+        st = G[j][e]
+        for i in range(st, e):
+            atama[i] = j - 1
+        e = st
     zaman = [None] * len(words)
     i = 0
     while i < len(words):
@@ -313,10 +339,20 @@ def parcala(cumle, d, f, maxw, hedef=6):
         bounds, start = [], 0
         for k in range(1, n):
             ideal = round(L * k / n)
-            # ideal sınıra ±1 içinde virgül varsa oraya kaydır
-            for c in (ideal, ideal - 1, ideal + 1):
-                if start < c < L and cumle[c - 1][0].endswith((",", ";", ":")):
-                    ideal = c; break
+            # ideal sınıra yakın en doğal kesim: virgülden sonra iyi; "ya | da", "bir | ..." gibi bağları koparma
+            def puan(c):
+                if not (start < c < L):
+                    return -99
+                once, sonra = cumle[c - 1][0].lower(), cumle[c][0].lower().strip('"')
+                p = -abs(c - ideal)
+                if once.endswith((",", ";", ":")):
+                    p += 3
+                if once in ("ya", "ve", "ile", "veya", "bir", "bu", "şu", "en", "çok", "hem"):
+                    p -= 4
+                if sonra.rstrip(",.?!;") in ("da", "de", "mı", "mi", "mu", "mü", "ki"):
+                    p -= 4
+                return p
+            ideal = max((ideal - 2, ideal - 1, ideal, ideal + 1, ideal + 2), key=lambda c: (puan(c), -abs(c - ideal)))
             ideal = max(start + 1, min(ideal, L - (n - k)))
             bounds.append(ideal); start = ideal
         parts, s0 = [], 0
