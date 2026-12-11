@@ -1,0 +1,47 @@
+{
+  "etiket": "TAPU KONTROLÜ",
+  "uyari": "Bilgilendirme amaçlıdır; hukuki danışmanlık yerine geçmez.",
+  "sahneler": [
+    {
+      "metin": "Ev almadan önce tapu kaydına hiç baktınız mı? Kapora vermeden önce kontrol etmeniz gereken beş şey var.",
+      "ekran": "5 KONTROL",
+      "video": "klipler/01.mp4",
+      "arama": "couple viewing house keys / apartment viewing (dikey)"
+    },
+    {
+      "metin": "Birincisi, tapu kaydını satıcıyla birlikte görün. Malik kendi tapu bilgilerini e-Devlet'ten görebilir, isterse emlak danışmanına da görüntüleme yetkisi verebilir.",
+      "ekran": "01 · TAPU KAYDI",
+      "video": "klipler/02.mp4",
+      "arama": "person checking documents on phone / laptop at table"
+    },
+    {
+      "metin": "İkincisi, şerhlere bakın. Haciz, ihtiyati tedbir ya da aile konutu şerhi satışı zorlaştırabilir, hatta engelleyebilir.",
+      "ekran": "02 · ŞERHLER",
+      "video": "klipler/03.mp4",
+      "arama": "reading contract closely, pen on paper close-up"
+    },
+    {
+      "metin": "Üçüncüsü, ipotek. İpotek satışa engel değil; ama kaldırılmazsa taşınmazla birlikte yeni malike geçer.",
+      "ekran": "03 · İPOTEK",
+      "video": "klipler/04.mp4",
+      "arama": "bank / mortgage paperwork, calculator, keys on table"
+    },
+    {
+      "metin": "Dördüncüsü, beyanlar hanesinde \"{6306|altı bin üç yüz altı} sayılı Kanun kapsamında\" notu var mı? Şubat ayındaki yönetmelik değişikliğiyle, riskli yapı şerhi kalktıktan sonra bu not düşülüyor.",
+      "ekran": "04 · 6306 NOTU",
+      "video": "klipler/05.mp4",
+      "arama": "old apartment building exterior / urban renewal construction"
+    },
+    {
+      "metin": "Beşincisi, kat irtifakı mı, kat mülkiyeti mi? Kat mülkiyetine iskân alındıktan sonra geçilir. Bazı bankalar kat irtifaklı konuta kredi vermeyebilir.",
+      "ekran": "05 · KAT MÜLKİYETİ",
+      "video": "klipler/06.mp4",
+      "arama": "new residential building under construction, crane"
+    },
+    {
+      "metin": "Göktürk ve Kemerburgaz'da tapu kaydını sizinle birlikte okuyoruz. Altın Emlak Göktürk.",
+      "video": "klipler/07.mp4",
+      "arama": "modern villa / residential complex with greenery, drone"
+    }
+  ]
+}
