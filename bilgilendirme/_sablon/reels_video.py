@@ -367,7 +367,9 @@ _CACHE = {}
 
 
 def altyazi(img, parca, aktif):
-    k = (id(parca), id(aktif))
+    # anahtar içerikten üretilir (id() yeniden kullanılabildiği için önceki sahnenin altyazısı dönebiliyordu)
+    ai = next((i for i, w in enumerate(parca) if w is aktif), -1)
+    k = (tuple(w[0] for w in parca), ai)
     if k not in _CACHE:
         lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
         _altyazi(lay, parca, aktif)
