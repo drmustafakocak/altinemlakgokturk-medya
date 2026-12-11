@@ -242,7 +242,7 @@ def hizala(pars, kel_json, segs):
                     c = 2.0 * math.log(dur / beklenen) ** 2
                     c += sum(max(0, a - merk[i], merk[i] - b) for i in range(st, e)) * 1.5
                     if e < n and not nok[e - 1]:
-                        c += 1.2
+                        c += 2.5
                 v = D[j - 1][st] + c
                 if v < D[j][e]:
                     D[j][e] = v; G[j][e] = st
@@ -529,8 +529,17 @@ def main():
             ff.stdin.write(img.convert("RGB").tobytes())
     ff.stdin.close(); ff.wait()
     if ses:
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-i", ses, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
-                        "-af", "apad", "-shortest", "-movflags", "+faststart", out], check=True)
+        muzik = sys.argv[sys.argv.index("--muzik") + 1] if "--muzik" in sys.argv else None
+        if muzik:  # arka plan müziği: konuşmanın ~15 dB altında, konuşurken ayrıca kısılır (sidechain)
+            fc = ("[1:a]aformat=sample_rates=44100:channel_layouts=stereo,apad,asplit=2[v][sc];"
+                  "[2:a]volume=-13dB[m];[m][sc]sidechaincompress=threshold=0.02:ratio=4:attack=20:release=400[md];"
+                  "[v][md]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]")
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-i", ses, "-stream_loop", "-1", "-i", muzik,
+                            "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                            "-shortest", "-movflags", "+faststart", out], check=True)
+        else:
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-i", ses, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                            "-af", "apad", "-shortest", "-movflags", "+faststart", out], check=True)
     else:
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-c:v", "copy",
                         "-c:a", "aac", "-shortest", "-movflags", "+faststart", out], check=True)
