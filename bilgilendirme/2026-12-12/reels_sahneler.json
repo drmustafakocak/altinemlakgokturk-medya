@@ -6,42 +6,70 @@
       "metin": "Ev almadan önce tapu kaydına hiç baktınız mı? Kapora vermeden önce kontrol etmeniz gereken beş şey var.",
       "ekran": "5 KONTROL",
       "video": "klipler/01.mp4",
-      "arama": "couple viewing house keys / apartment viewing (dikey)"
+      "arama": "couple viewing house keys / apartment viewing (dikey)",
+      "aday_klipler": [
+        "https://www.pexels.com/video/a-realtor-handing-over-the-keys-to-the-married-couple-7817154/",
+        "https://www.pexels.com/video/happy-couple-with-keys-of-their-new-home-7646757/"
+      ]
     },
     {
       "metin": "Birincisi, tapu kaydını satıcıyla birlikte görün. Malik kendi tapu bilgilerini e-Devlet'ten görebilir, isterse emlak danışmanına da görüntüleme yetkisi verebilir.",
       "ekran": "01 · TAPU KAYDI",
       "video": "klipler/02.mp4",
-      "arama": "person checking documents on phone / laptop at table"
+      "arama": "person checking documents on phone / laptop at table",
+      "aday_klipler": [
+        "https://www.pexels.com/video/a-person-using-a-smartphone-and-a-laptop-computer-12703241/",
+        "https://www.pexels.com/video/a-person-using-his-phone-and-putting-it-on-the-table-7223986/"
+      ]
     },
     {
       "metin": "İkincisi, şerhlere bakın. Haciz, ihtiyati tedbir ya da aile konutu şerhi satışı zorlaştırabilir, hatta engelleyebilir.",
       "ekran": "02 · ŞERHLER",
       "video": "klipler/03.mp4",
-      "arama": "reading contract closely, pen on paper close-up"
+      "arama": "reading contract closely, pen on paper close-up",
+      "aday_klipler": [
+        "https://www.pexels.com/video/person-signing-a-document-7578633/",
+        "https://www.pexels.com/video/a-person-signing-documents-8814707/"
+      ]
     },
     {
       "metin": "Üçüncüsü, ipotek. İpotek satışa engel değil; ama kaldırılmazsa taşınmazla birlikte yeni malike geçer.",
       "ekran": "03 · İPOTEK",
       "video": "klipler/04.mp4",
-      "arama": "bank / mortgage paperwork, calculator, keys on table"
+      "arama": "bank / mortgage paperwork, calculator, keys on table",
+      "aday_klipler": [
+        "https://www.pexels.com/video/a-man-signing-a-document-7841671/",
+        "https://www.pexels.com/search/videos/mortgage/"
+      ]
     },
     {
       "metin": "Dördüncüsü, beyanlar hanesinde \"{6306|altı bin üç yüz altı} sayılı Kanun kapsamında\" notu var mı? Şubat ayındaki yönetmelik değişikliğiyle, riskli yapı şerhi kalktıktan sonra bu not düşülüyor.",
       "ekran": "04 · 6306 NOTU",
       "video": "klipler/05.mp4",
-      "arama": "old apartment building exterior / urban renewal construction"
+      "arama": "old apartment building exterior / urban renewal construction",
+      "aday_klipler": [
+        "https://www.pexels.com/search/videos/apartment%20building/",
+        "https://www.pexels.com/search/videos/building%20facade/"
+      ]
     },
     {
       "metin": "Beşincisi, kat irtifakı mı, kat mülkiyeti mi? Kat mülkiyetine iskân alındıktan sonra geçilir. Bazı bankalar kat irtifaklı konuta kredi vermeyebilir.",
       "ekran": "05 · KAT MÜLKİYETİ",
       "video": "klipler/06.mp4",
-      "arama": "new residential building under construction, crane"
+      "arama": "new residential building under construction, crane",
+      "aday_klipler": [
+        "https://www.pexels.com/video/drone-footage-of-a-crane-by-an-apartment-building-11927172/",
+        "https://www.pexels.com/video/time-lapse-video-of-buildings-under-construction-7025003/"
+      ]
     },
     {
       "metin": "Göktürk ve Kemerburgaz'da tapu kaydını sizinle birlikte okuyoruz. Altın Emlak Göktürk.",
       "video": "klipler/07.mp4",
-      "arama": "modern villa / residential complex with greenery, drone"
+      "arama": "modern villa / residential complex with greenery, drone",
+      "aday_klipler": [
+        "https://www.pexels.com/video/aerial-view-of-residential-area-with-greenery-32794860/",
+        "https://www.pexels.com/video/aerial-view-of-buildings-and-houses-surrounded-by-trees-4775206/"
+      ]
     }
   ]
 }
