@@ -4,7 +4,8 @@
 Reels, carousel görsellerinden DEĞİL, konuya uygun video çekimlerinden (stok/özgün) oluşturulur.
 
 Kullanım:
-  python3 reels_video.py <reels_sahneler.json> <cikti.mp4> [--ses seslendirme.mp3] [--seslendirme-yaz]
+  python3 reels_video.py <reels_sahneler.json> <cikti.mp4> [--ses seslendirme.mp3 [--kelimeler kelimeler.json]] [--seslendirme-yaz]
+  --kelimeler: whisper.cpp kelime zamanları (önerilir; altyazı vurgusu konuşmaya birebir oturur)
 
 reels_sahneler.json:
   {
@@ -168,10 +169,87 @@ def dagit(words, segs):
     return out
 
 
-def zamanla(sahneler, ses):
+def _norm(t):
+    t = unicodedata.normalize("NFC", t).replace("İ", "i").replace("I", "ı").lower()
+    t = t.replace("â", "a").replace("î", "i").replace("û", "u")
+    return re.sub(r"[^a-zçğıöşü0-9]", "", t)
+
+
+def hizala(pars, kel_json, segs):
+    """Konuşma tanıma (whisper) kelime zamanlarını metindeki kelimelere harf düzeyinde eşler,
+    sessizliklere göre düzeltir → her paragraf için [(bas, son)]."""
+    import difflib
+    wk = [k for k in json.load(open(kel_json, encoding="utf-8")) if _norm(k["w"])]
+    # whisper karakter dizisi ve her karakterin zamanı
+    hs, ht = [], []
+    for k in wk:
+        n = _norm(k["w"]); d = (k["t1"] - k["t0"]) / max(1, len(n))
+        for j, ch in enumerate(n):
+            hs.append(ch); ht.append(k["t0"] + j * d)
+    # metin karakter dizisi
+    words = [w for ws in pars for w in ws]
+    ms, wpos = [], []
+    for w in words:
+        n = _norm(w[1]); wpos.append((len(ms), len(ms) + max(1, len(n)))); ms.extend(n or "_")
+    sm = difflib.SequenceMatcher(None, "".join(ms), "".join(hs), autojunk=False)
+    m2h = [None] * len(ms)
+    for a, b, n in sm.get_matching_blocks():
+        for i in range(n):
+            m2h[a + i] = b + i
+    # eşleşmeyen karakterlere komşulardan doğrusal zaman ver
+    zt = [ht[h] if h is not None else None for h in m2h]
+    bil = [i for i, z in enumerate(zt) if z is not None]
+    for i in range(len(zt)):
+        if zt[i] is None:
+            sol = max([b for b in bil if b < i], default=None); sag = min([b for b in bil if b > i], default=None)
+            if sol is None: zt[i] = zt[sag]
+            elif sag is None: zt[i] = zt[sol]
+            else: zt[i] = zt[sol] + (zt[sag] - zt[sol]) * (i - sol) / (sag - sol)
+    bas = [zt[a] for a, b in wpos]
+    son = [zt[b - 1] for a, b in wpos]
+    # her kelimeyi (whisper zamanının ortasına göre) bir konuşma parçasına ata; parçalar sessizlikle ayrılır,
+    # kelimeler parça içinde hece ağırlığıyla yayılır → sınırlar gerçek sessizliklere oturur
+    def parca_bul(t):
+        en, ed = 0, 1e9
+        for j, (a, b) in enumerate(segs):
+            d = 0 if a <= t <= b else min(abs(t - a), abs(t - b))
+            if d < ed:
+                en, ed = j, d
+        return en
+    atama = [parca_bul((x + y) / 2) for x, y in zip(bas, son)]
+    for i in range(1, len(atama)):  # sıra bozulmasın
+        atama[i] = max(atama[i], atama[i - 1])
+    # parça sınırları çoğunlukla noktalama sonrasına düşer: bir kelime kaymışsa düzelt
+    nok = [bool(re.search(r"[.,;:?!]\W*$", w[0])) for w in words]
+    for i in range(1, len(words)):
+        if atama[i] != atama[i - 1] and not nok[i - 1]:
+            if i >= 2 and nok[i - 2] and atama[i - 2] == atama[i - 1]:
+                atama[i - 1] = atama[i]
+            elif nok[i]:
+                atama[i] = atama[i - 1]
+    zaman = [None] * len(words)
+    i = 0
+    while i < len(words):
+        j = i
+        while j < len(words) and atama[j] == atama[i]:
+            j += 1
+        for k, z in zip(range(i, j), dagit(words[i:j], [segs[atama[i]]])):
+            zaman[k] = z
+        i = j
+    out, k = [], 0
+    for ws in pars:
+        out.append(zaman[k:k + len(ws)]); k += len(ws)
+    return out
+
+
+def zamanla(sahneler, ses, kel=None):
     pars = [kelimeler(s["metin"]) for s in sahneler]
     sonuc = []  # her sahne: (bas, son, [(kelime, bas, son)], cumle_listesi)
-    if ses:
+    if ses and kel:
+        segs, T = konusma_parcalari(ses)
+        for ws, zs in zip(pars, hizala(pars, kel, segs)):
+            sonuc.append([ws, zs, cumleler(ws)])
+    elif ses:
         segs, T = konusma_parcalari(ses)
         gruplar = dp_bol(segs, [sum(agirlik(w[1]) for w in ws) for ws in pars])
         for ws, g in zip(pars, gruplar):
@@ -366,7 +444,8 @@ def main():
     sh = cfg["sahneler"]
     if "--seslendirme-yaz" in sys.argv:
         open(os.path.splitext(out)[0] + ".txt", "w", encoding="utf-8").write("\n\n".join(okunus(s["metin"]) for s in sh) + "\n")
-    plan, T = zamanla(sh, ses)
+    kel = sys.argv[sys.argv.index("--kelimeler") + 1] if "--kelimeler" in sys.argv else None
+    plan, T = zamanla(sh, ses, kel)
     kar = alt_karartma()
     tmp = out + ".sessiz.mp4"
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
