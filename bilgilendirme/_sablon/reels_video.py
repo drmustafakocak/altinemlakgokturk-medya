@@ -118,6 +118,37 @@ def bol(segs, n):
     return out
 
 
+def dp_bol(segs, agirliklar, lam=1.5):
+    """Konuşma parçalarını len(agirliklar) gruba ayırır: uzun sessizlikleri tercih eder, grup süresinin
+    metin ağırlığından beklenen süreden sapmasını cezalandırır (dinamik programlama)."""
+    n = len(agirliklar)
+    if n <= 1 or len(segs) < n:
+        return bol(segs, n)
+    import math
+    span = segs[-1][1] - segs[0][0]; tw = sum(agirliklar)
+    pred = [span * w / tw for w in agirliklar]
+    m = len(segs)
+    INF = float("inf")
+    # best[k][j]: ilk k grup, k. grup segs[j-1] ile bitiyor (j parça kullanıldı)
+    best = [[INF] * (m + 1) for _ in range(n + 1)]; geri = [[0] * (m + 1) for _ in range(n + 1)]
+    best[0][0] = 0.0
+    for k in range(1, n + 1):
+        for j in range(k, m - (n - k) + 1):
+            for i in range(k - 1, j):
+                if best[k - 1][i] == INF:
+                    continue
+                dur = segs[j - 1][1] - segs[i][0]
+                c = best[k - 1][i] + lam * math.log(max(dur, 0.05) / pred[k - 1]) ** 2
+                if j < m:
+                    c -= segs[j][0] - segs[j - 1][1]
+                if c < best[k][j]:
+                    best[k][j] = c; geri[k][j] = i
+    out, j = [], m
+    for k in range(n, 0, -1):
+        i = geri[k][j]; out.append(segs[i:j]); j = i
+    return out[::-1]
+
+
 def dagit(words, segs):
     """Kelimeleri (ağırlığa göre) konuşma parçalarının sesli süresine yayar → [(bas, son)]."""
     tot = sum(b - a for a, b in segs)
@@ -142,13 +173,23 @@ def zamanla(sahneler, ses):
     sonuc = []  # her sahne: (bas, son, [(kelime, bas, son)], cumle_listesi)
     if ses:
         segs, T = konusma_parcalari(ses)
-        gruplar = bol(segs, len(pars))
+        gruplar = dp_bol(segs, [sum(agirlik(w[1]) for w in ws) for ws in pars])
         for ws, g in zip(pars, gruplar):
             cs = cumleler(ws)
-            cg = bol(g, len(cs))
-            zs = []
-            for c, gg in zip(cs, cg):
-                zs += dagit(c, gg)
+            # cümleler sessizliklere oturtulur; cümle süreleri beklenenden çok saparsa (cümle sonunda duraksama yoksa)
+            # kelimeler paragrafın tüm sesli süresine hece ağırlığıyla yayılır
+            cw = [sum(agirlik(w[1]) for w in c) for c in cs]
+            cg = dp_bol(g, cw) if len(cs) > 1 else [g]
+            gs = sum(b - a for a, b in g); oran = []
+            for c, gg, w in zip(cs, cg, cw):
+                beklenen = gs * w / sum(cw)
+                oran.append(sum(b - a for a, b in gg) / beklenen if gg and beklenen else 0)
+            if all(0.55 <= o <= 1.8 for o in oran):
+                zs = []
+                for c, gg in zip(cs, cg):
+                    zs += dagit(c, gg)
+            else:
+                zs = dagit(ws, g)
             sonuc.append([ws, zs, cs])
     else:
         t = 0.4; T = None
