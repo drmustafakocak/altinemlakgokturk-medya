@@ -1,0 +1,168 @@
+{
+  "yayin_tarihi": "2026-12-12",
+  "konu": "Ev almadan önce tapuya bakın: Şerh, ipotek, beyan ve 6306 notu nasıl kontrol edilir?",
+  "kategori": "Genel",
+  "format": "carousel",
+  "etiket": "TAPU KONTROLÜ",
+  "seri": "BİLGİ NOTU",
+  "sayfalar": [
+    {
+      "tip": "kapak",
+      "ust": "Ev almadan önce",
+      "ust2": "tapu kaydını okuyun",
+      "buyuk": [
+        "7 kontrol"
+      ],
+      "alt": "Şerh, beyan, ipotek ve kat mülkiyeti",
+      "aciklama": "Göktürk ve Kemerburgaz'da konut almayı düşünenler için tapu kaydında nelere bakılacağına dair kısa bir rehber."
+    },
+    {
+      "tip": "madde",
+      "no": "01",
+      "baslik": "Kaydı satıcıyla birlikte görün",
+      "vurgu": "İlk adım",
+      "metin": "Taşınmaz sahibi kendi tapu bilgilerini **e-Devlet'teki \"Tapu Bilgileri Sorgulama\"** hizmetinden görebilir.",
+      "not": "Malik, Web Tapu ve e-Devlet'teki \"Taşınmaz Yetkilendirme İşlemleri\" ile emlak danışmanına tapu bilgisini görüntüleme yetkisi de verebilir.",
+      "grafik": {
+        "tip": "akis",
+        "adimlar": [
+          "Satıcı e-Devlet'e girer",
+          "Danışmana yetki verir",
+          "Kayıt birlikte incelenir"
+        ]
+      }
+    },
+    {
+      "tip": "madde",
+      "no": "02",
+      "baslik": "Kayıttaki kısıtlamalara bakın",
+      "vurgu": "Takyidat nedir?",
+      "metin": "TKGM'nin tanımıyla takyidat; mülkiyet hakkını kısıtlayan **şerhler, beyanlar, irtifak hakları ve rehinlerin** genel adı.",
+      "not": "Kayıt temiz görünse bile bu bölümlerin tek tek okunması gerekir.",
+      "grafik": {
+        "tip": "liste",
+        "maddeler": [
+          "Şerhler",
+          "Beyanlar",
+          "Rehinler"
+        ]
+      }
+    },
+    {
+      "tip": "madde",
+      "no": "03",
+      "baslik": "Şerhler satışı etkileyebilir",
+      "metin": "Haciz, ihtiyati tedbir ya da **aile konutu şerhi** gibi kayıtlar satışı zorlaştırabilir veya engelleyebilir.",
+      "not": "Her şerhin sonucu farklı; gerekirse hukukçuya danışın.",
+      "grafik": {
+        "tip": "kontrol",
+        "maddeler": [
+          [
+            "Haciz",
+            "Kim lehine, hangi alacak için?"
+          ],
+          [
+            "İhtiyati tedbir",
+            "Taşınmazla ilgili dava var mı?"
+          ],
+          [
+            "Aile konutu",
+            "Satış için eşin rızası gerekir."
+          ]
+        ]
+      }
+    },
+    {
+      "tip": "madde",
+      "no": "04",
+      "baslik": "İpotek satışa engel değil, ama kayıt kalır",
+      "vurgu": "Rehinler hanesi",
+      "metin": "TKGM'ye göre ipotekli taşınmaz **ipotek borcuyla birlikte** devredilebilir. Yani ipotek kaldırılmazsa kayıt yeni malike geçer.",
+      "not": "İpoteğin devirden önce mi kaldırılacağını ve bunun nasıl yapılacağını satış öncesinde netleştirin.",
+      "grafik": {
+        "tip": "buyuk",
+        "metin": "!",
+        "etiket": "Kaldırılmazsa yeni malike geçer"
+      }
+    },
+    {
+      "tip": "madde",
+      "no": "05",
+      "baslik": "Beyanlarda \"6306\" notunu arayın",
+      "vurgu": "Şubat 2026 değişikliği",
+      "metin": "4 Şubat 2026'da Resmî Gazete'de yayımlanan yönetmelik değişikliğiyle, riskli yapı şerhi terkin edildikten sonra tapunun beyanlar hanesine **\"6306 sayılı Kanun kapsamında\"** olduğuna dair belirtme yapılıyor.",
+      "not": "Bu not varsa parselde yapılacak işlemler kentsel dönüşüm kanunu kapsamında yürütülür.",
+      "grafik": {
+        "tip": "liste",
+        "maddeler": [
+          "\"6306 sayılı Kanun kapsamında\""
+        ]
+      }
+    },
+    {
+      "tip": "madde",
+      "no": "06",
+      "baslik": "Kat irtifakı mı, kat mülkiyeti mi?",
+      "vurgu": "İskân durumu",
+      "metin": "Kat irtifakı, inşaatı süren ya da planlanan binalarda kurulur. **Kat mülkiyetine geçiş** ise yapı kullanma izni (iskân) alındıktan sonra olur.",
+      "not": "Bazı bankalar kat irtifaklı konutlara kredi vermeyebilir. İskân başvurusunun durumunu ilgili belediyeden öğrenebilirsiniz.",
+      "grafik": {
+        "tip": "akis",
+        "adimlar": [
+          "Kat irtifakı: yapım aşaması",
+          "İskân alınır",
+          "Kat mülkiyeti"
+        ]
+      }
+    },
+    {
+      "tip": "madde",
+      "no": "07",
+      "baslik": "Kapora vermeden önce kontrol listesi",
+      "vurgu": "Ne yapmalısınız?",
+      "metin": "",
+      "grafik": {
+        "tip": "kontrol",
+        "maddeler": [
+          [
+            "Güncel tapu kaydını görün",
+            "Şerh, beyan ve rehin hanelerini okuyun."
+          ],
+          [
+            "İpoteği netleştirin",
+            "Devirden önce kaldırılacak mı?"
+          ],
+          [
+            "6306 notuna bakın",
+            "Beyanlar hanesinde kayıt var mı?"
+          ],
+          [
+            "Kat mülkiyeti / iskân",
+            "Tapudaki durumu ve belediye kaydını kontrol edin."
+          ]
+        ]
+      }
+    },
+    {
+      "tip": "son",
+      "baslik": [
+        "Tapu kaydını",
+        "birlikte okuyalım."
+      ],
+      "metin": "Göktürk ve Kemerburgaz'da alım sürecinde tapu kaydını satıcıyla birlikte inceliyor, sorulması gereken soruları baştan netleştiriyoruz.",
+      "kaynak": "Kaynak: TKGM Sıkça Sorulan Sorular; e-Devlet TKGM hizmetleri; 6306 Sayılı Kanunun Uygulama Yönetmeliğinde Değişiklik (RG 04.02.2026). Bilgilendirme amaçlıdır; hukuki danışmanlık yerine geçmez."
+    }
+  ],
+  "aciklama": "Bir evin tapusu, ilanda yazmayan pek çok şeyi söyler: haciz, ipotek, aile konutu şerhi ya da kentsel dönüşüm notu. 📄\n\nKapora vermeden önce tapu kaydını satıcıyla birlikte okumak, sürprizleri işlem gününden önce görmenizi sağlar.\n\nBilmeniz gerekenler:\n• Malik kendi kaydını e-Devlet'teki \"Tapu Bilgileri Sorgulama\"dan görebilir; \"Taşınmaz Yetkilendirme İşlemleri\" ile emlak danışmanına görüntüleme yetkisi verebilir\n• Takyidat; şerhler, beyanlar, irtifak hakları ve rehinlerin genel adıdır\n• Haciz, ihtiyati tedbir veya aile konutu şerhi satışı zorlaştırabilir ya da engelleyebilir\n• İpotekli taşınmaz ipotek borcuyla birlikte devredilebilir; ipoteğin devirden önce kaldırılıp kaldırılmayacağını netleştirin\n• 4 Şubat 2026'da yayımlanan yönetmelik değişikliğiyle riskli yapı şerhi terkin edildikten sonra beyanlar hanesine \"6306 sayılı Kanun kapsamında\" belirtmesi yapılıyor\n• Kat irtifakı yapım aşamasını, kat mülkiyeti iskân sonrasını gösterir; bazı bankalar kat irtifaklı konutlara kredi vermeyebilir\n\nGöktürk ve Kemerburgaz'da alım sürecinde tapu kaydını birlikte inceleyelim.\n\n📞 0532 464 75 19\n🌐 altinemlakgokturk.com\n\nKaynak: TKGM Sıkça Sorulan Sorular; e-Devlet TKGM hizmetleri; 6306 Sayılı Kanunun Uygulama Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik (RG 04.02.2026). Bu paylaşım bilgilendirme amaçlıdır; hukuki danışmanlık yerine geçmez.\n\n#tapu #tapukontrolü #evalırken #göktürk #kemerburgaz #eyüpsultan #altinemlakgokturk #altınemlak",
+  "kaynaklar": [
+    "https://turkiye.gov.tr/tapu-ve-kadastro-genel-mudurlugu",
+    "https://www.tkgm.gov.tr/sites/default/files/2021-08/Sik%C3%A7a%2BSorulan%2BSorular.doc",
+    "https://www.hukukihaber.net/6306-sayili-kanunun-uygulama-yonetmeliginde-yapilan-degisikliklerin-onceki-duzenleme-ile-karsilastirmali-olarak-degerlendirilmesi",
+    "https://www.cnbce.com/gayrimenkul/kentsel-donusum-mevzuatinda-degisiklik-riskli-yapinin-tapu-kaydina-serh-konulacak-h24345",
+    "https://www.alomaliye.com/2026/02/04/6306-sayili-kentsel-donusum-kanunu-uygulama-yonetmeliginde-onemli-degisiklikler/",
+    "https://www.harbiyehukuk.com/tapu-kaydinda-serh-ve-beyan-bulunmasi/",
+    "https://www.akbank.com/blog/kat-irtifaki-nedir-kat-mulkiyeti-ile-arasindaki-farklar",
+    "https://www.isbank.com.tr/blog/kat-irtifaki-kat-mulkiyeti-nedir-ve-farklari-nelerdir",
+    "https://www.posta.com.tr/ekonomi/binalarda-iskana-dikkat-2241564"
+  ]
+}
