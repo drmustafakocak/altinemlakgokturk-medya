@@ -7,6 +7,7 @@ Kullanım:
 
 icerik.json alanları (örnek: ../2026-11-21/icerik.json):
   etiket, seri, sayfalar[ kapak | madde | son ], aciklama, kaynaklar
+  sayfa.sure (isteğe bağlı, sn): Reels sahne süresi — seslendirmeyle eşlemek için
   madde.grafik.tip: akis | takvim | liste | oran | buyuk | kontrol | (yok)
   Metinde **kalın** yazım desteklenir.
 Çıktı: post/01.png ... (PNG), instagram_jpg/01.jpg ..., story.png, aciklama.txt, [reels.mp4]
@@ -168,7 +169,8 @@ def kapak(img, d, s, ic):
     d.rectangle((M, y, M + 128, y + 7), fill=GOLD); y += 40
     for ln in wrap(d, s["aciklama"], F("r", 30), W - 2 * M - 60):
         d.text((M, y), ln, font=F("r", 30), fill=(190, 190, 190)); y += 44
-    d.text((W - M, FOOT_Y - 52), "KAYDIRIN  →", font=F("b", 24), fill=GOLD, anchor="rm")
+    if ic.get("format") != "reels":
+        d.text((W - M, FOOT_Y - 52), "KAYDIRIN  →", font=F("b", 24), fill=GOLD, anchor="rm")
     return y
 
 
@@ -384,7 +386,7 @@ def reels(pages, out, ic):
         if s["tip"] == "son":
             ImageDraw.Draw(c).rectangle((0, 210 + FOOT_Y - 40, 1080, 1920), fill=INK)
             c.paste(im.crop((0, FOOT_Y - 40, W, H)), (0, 210 + FOOT_Y - 40))
-        frames.append((dur[s["tip"]], c))
+        frames.append((float(s.get("sure", dur[s["tip"]])), c))
     XF = 0.45
     total = sum(t for t, _ in frames) - XF * (len(frames) - 1)
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "1080x1920", "-r", str(FPS),

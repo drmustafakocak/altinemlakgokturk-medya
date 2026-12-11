@@ -35,7 +35,13 @@ Her hafta Cumartesi 10:00'da altinemlakgokturk Instagram hesabında 1 bilgilendi
 - Dil: profesyonel, anlaşılır, samimi; klişe yok ("kaçırılmayacak fırsat", "hayallerinizdeki ev", "hemen arayın" kullanma). İlk cümle konuya özel bir kanca.
 
 ## FORMAT seçimi
-- Varsayılan **carousel** (kapak + 4–7 madde + son sayfa; en fazla 10). Adım adım/çok maddeli, rakam ve tarih içeren konular.
+> **KALICI KARAR (11 Aralık 2026, Dr. Mustafa Koçak):** Bundan sonra Cumartesi paylaşımları **Reels** olur (carousel yalnızca kullanıcı isterse). Reels **seslendirmeli** hazırlanır:
+> - Seslendirme: HeyGen, **Chrome tarayıcı üzerinden** (kullanıcının HeyGen web hesabı), ses kimliği `1b57fb88c283435aa7fbe5939c990716` ("Dr. Mustafa Koçak" klon sesi). Avatar videosu değil, yalnızca ses (TTS) üretilir.
+> - **Kredi tasarrufu:** Metni önce depoda kesinleştir; HeyGen'de tek seferde, tek ses dosyası üret. Deneme/yeniden üretim yapma; gerekirse yalnızca hatalı cümleyi yeniden üret.
+> - **Doğal ses:** Konuşma dili, kısa cümleler, virgüllerle nefes yerleri; rakam ve tarihleri okunuşuyla yaz ("altı bin üç yüz altı"). Robotik/okuma tonu olmasın. Metin ~100–125 kelime (~40–45 sn); her paragraf bir sahne (sayfa sayısı = paragraf sayısı).
+> - Metin `S/seslendirme.txt`. Ses gelince sahne sürelerini (`sayfalar[].sure`) sese göre ayarla, `reels.mp4` üret, sesi ffmpeg ile ekle (`reels_sesli.mp4` → yayında bu kullanılır).
+> - Chrome araçları bu oturumda yoksa (bulut çalışması): sessiz reels + seslendirme metnini hazırla, kullanıcıya bildir; Chrome erişimi için görevin masaüstü uygulamasında "Require this computer" açık olmalı. HeyGen API (Composio) cüzdan bakiyesi 0 olduğundan kullanıcı açıkça istemedikçe API ile üretme.
+- (11.12.2026'dan önce varsayılan) **carousel** (kapak + 4–7 madde + son sayfa; en fazla 10). Adım adım/çok maddeli, rakam ve tarih içeren konular.
 - **Reels**: tek ve çarpıcı mesaj, hesaplama örneği, "biliyor muydunuz" türü konular. Reels de aynı icerik.json'dan `--reels` ile üretilir (sayfalar sahne olur, ~30–40 sn, sessiz; kullanıcı isterse uygulamada müzik ekleyebilir). Reels haftalarında madde sayısını 4–5'te tut.
 
 ## 1) PERŞEMBE — konu önerisi

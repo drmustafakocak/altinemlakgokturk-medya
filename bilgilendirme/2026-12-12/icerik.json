@@ -2,7 +2,7 @@
   "yayin_tarihi": "2026-12-12",
   "konu": "Ev almadan önce tapuya bakın: Şerh, ipotek, beyan ve 6306 notu nasıl kontrol edilir?",
   "kategori": "Genel",
-  "format": "carousel",
+  "format": "reels",
   "etiket": "TAPU KONTROLÜ",
   "seri": "BİLGİ NOTU",
   "sayfalar": [
@@ -11,7 +11,7 @@
       "ust": "Ev almadan önce",
       "ust2": "tapu kaydını okuyun",
       "buyuk": [
-        "7 kontrol"
+        "5 kontrol"
       ],
       "alt": "Şerh, beyan, ipotek ve kat mülkiyeti",
       "aciklama": "Göktürk ve Kemerburgaz'da konut almayı düşünenler için tapu kaydında nelere bakılacağına dair kısa bir rehber."
@@ -35,22 +35,6 @@
     {
       "tip": "madde",
       "no": "02",
-      "baslik": "Kayıttaki kısıtlamalara bakın",
-      "vurgu": "Takyidat nedir?",
-      "metin": "TKGM'nin tanımıyla takyidat; mülkiyet hakkını kısıtlayan **şerhler, beyanlar, irtifak hakları ve rehinlerin** genel adı.",
-      "not": "Kayıt temiz görünse bile bu bölümlerin tek tek okunması gerekir.",
-      "grafik": {
-        "tip": "liste",
-        "maddeler": [
-          "Şerhler",
-          "Beyanlar",
-          "Rehinler"
-        ]
-      }
-    },
-    {
-      "tip": "madde",
-      "no": "03",
       "baslik": "Şerhler satışı etkileyebilir",
       "metin": "Haciz, ihtiyati tedbir ya da **aile konutu şerhi** gibi kayıtlar satışı zorlaştırabilir veya engelleyebilir.",
       "not": "Her şerhin sonucu farklı; gerekirse hukukçuya danışın.",
@@ -74,7 +58,7 @@
     },
     {
       "tip": "madde",
-      "no": "04",
+      "no": "03",
       "baslik": "İpotek satışa engel değil, ama kayıt kalır",
       "vurgu": "Rehinler hanesi",
       "metin": "TKGM'ye göre ipotekli taşınmaz **ipotek borcuyla birlikte** devredilebilir. Yani ipotek kaldırılmazsa kayıt yeni malike geçer.",
@@ -87,7 +71,7 @@
     },
     {
       "tip": "madde",
-      "no": "05",
+      "no": "04",
       "baslik": "Beyanlarda \"6306\" notunu arayın",
       "vurgu": "Şubat 2026 değişikliği",
       "metin": "4 Şubat 2026'da Resmî Gazete'de yayımlanan yönetmelik değişikliğiyle, riskli yapı şerhi terkin edildikten sonra tapunun beyanlar hanesine **\"6306 sayılı Kanun kapsamında\"** olduğuna dair belirtme yapılıyor.",
@@ -101,7 +85,7 @@
     },
     {
       "tip": "madde",
-      "no": "06",
+      "no": "05",
       "baslik": "Kat irtifakı mı, kat mülkiyeti mi?",
       "vurgu": "İskân durumu",
       "metin": "Kat irtifakı, inşaatı süren ya da planlanan binalarda kurulur. **Kat mülkiyetine geçiş** ise yapı kullanma izni (iskân) alındıktan sonra olur.",
@@ -112,34 +96,6 @@
           "Kat irtifakı: yapım aşaması",
           "İskân alınır",
           "Kat mülkiyeti"
-        ]
-      }
-    },
-    {
-      "tip": "madde",
-      "no": "07",
-      "baslik": "Kapora vermeden önce kontrol listesi",
-      "vurgu": "Ne yapmalısınız?",
-      "metin": "",
-      "grafik": {
-        "tip": "kontrol",
-        "maddeler": [
-          [
-            "Güncel tapu kaydını görün",
-            "Şerh, beyan ve rehin hanelerini okuyun."
-          ],
-          [
-            "İpoteği netleştirin",
-            "Devirden önce kaldırılacak mı?"
-          ],
-          [
-            "6306 notuna bakın",
-            "Beyanlar hanesinde kayıt var mı?"
-          ],
-          [
-            "Kat mülkiyeti / iskân",
-            "Tapudaki durumu ve belediye kaydını kontrol edin."
-          ]
         ]
       }
     },
