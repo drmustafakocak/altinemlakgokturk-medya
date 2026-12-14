@@ -18,9 +18,10 @@
   "Göktürk",
   "Kemerburgaz"
  ],
- "oncelikli_bolgeler_not": "Kullanıcı (24.11.2026): carousel'de önce Göktürk'teki portföyler, sonra diğerleri. Liste sırası öncelik sırasıdır (1. Göktürk, 2. Kemerburgaz — 23.11 kuralından, 3. diğerleri); grup içinde yeni önce, sonra no büyükten küçüğe.",
+ "oncelikli_bolgeler_not": "Kullanıcı (14.12.2026, 24.11 kuralını günceller): carousel sırası önce hiç paylaşılmamış yeni ilanlar (bölgeden bağımsız), sonra Göktürk'teki diğer ilanlar, sonra Göktürk dışı ilanlar (Kemerburgaz listede ikinci olduğu için diğerlerinden önce gelir). Grup içinde no büyükten küçüğe.",
  "haric_site_adlari": [
   "Prive"
  ],
- "haric_site_adlari_not": "Kullanıcı (24.11.2026): Prive sitesindeki portföyler bültene konmaz. (30.11.2026 düzeltme: Zenginbahçe 2 dışlaması genel değil, yalnızca 480448'e özeldi — haric_tutulan'da kalır.) İlan başlığında, og:title'da veya açıklamasında bu site adı geçen ilan portfoy_veri.json'a yazılmaz; emin olunamayan durumda onay mesajında sor."
+ "haric_site_adlari_not": "Kullanıcı (24.11.2026): Prive sitesindeki portföyler bültene konmaz. (30.11.2026 düzeltme: Zenginbahçe 2 dışlaması genel değil, yalnızca 480448'e özeldi — haric_tutulan'da kalır.) İlan başlığında, og:title'da veya açıklamasında bu site adı geçen ilan portfoy_veri.json'a yazılmaz; emin olunamayan durumda onay mesajında sor.",
+ "secim_kurali": "Kullanıcı (14.12.2026): 1) hiç paylaşılmamış ilanlar; 2) bir önceki hafta paylaşılmamış ilanlar öncelikli (en uzun süredir paylaşılmayan önce); 3) 8'e tamamlamak için geçen hafta paylaşılanlardan arka arkaya en az paylaşılmış olan. Bir ilan arka arkaya paylaşılırken başka bir ilan arka arkaya dışarıda kalmamalı. Geçmiş: onceki_bulten.json paylasim_gecmisi."
 }

@@ -411,16 +411,38 @@ def aciklama(durum, liste, hafta):
 ADET = 8                                       # carousel: kapak + en fazla 8 portföy + son kapak = 10 görsel
 
 
-def sec(tum, paylasilanlar, tohum):
-    """Önce hiç paylaşılmamış ilanlar (yeniler başta); 8'e tamamlamak için daha önce paylaşılanlardan rastgele."""
+def sec(tum, paylasilanlar, tohum, gecmis=None):
+    """Seçim (kullanıcı, 14.12.2026):
+    1) hiç paylaşılmamış ilanlar;
+    2) önceki paylaşılanlardan, bir önceki hafta paylaşılmamış olanlar (en uzun süredir paylaşılmayan önce);
+    3) 8'e tamamlamak için geçen hafta paylaşılanlar (arka arkaya en az paylaşılmış olan önce).
+    Böylece bir ilan arka arkaya paylaşılırken başka bir ilan arka arkaya dışarıda kalmaz.
+    gecmis: {"YYYY-MM-DD": [no, ...]} — o seride her yayında paylaşılan no'lar (onceki_bulten.json paylasim_gecmisi)."""
+    gecmis = gecmis or {}
+    tarihler = sorted(gecmis, reverse=True)            # yeniden eskiye
+    def son_tarih(no):
+        return next((t for t in tarihler if no in gecmis[t]), "")
+    def seri(no):                                      # son haftalardan geriye doğru kesintisiz paylaşım sayısı
+        n = 0
+        for t in tarihler:
+            if no not in gecmis[t]:
+                break
+            n += 1
+        return n
+    rnd = random.Random(tohum)
+    zar = {int(p["no"]): rnd.random() for p in tum}
     sira = lambda p: (not p.get("yeni"), -int(p["no"]))
     hic = sorted([p for p in tum if int(p["no"]) not in paylasilanlar], key=sira)
     eski = [p for p in tum if int(p["no"]) in paylasilanlar]
-    secilen = hic[:ADET]
-    if len(secilen) < ADET and eski:
-        rnd = random.Random(tohum)
-        secilen += rnd.sample(eski, min(len(eski), ADET - len(secilen)))
-    return sorted(secilen, key=lambda p: (oncelik(p),) + sira(p))
+    eski.sort(key=lambda p: (seri(int(p["no"])), son_tarih(int(p["no"])), zar[int(p["no"])]))
+    return siraya_koy((hic + eski)[:ADET], paylasilanlar)
+
+
+def siraya_koy(liste, paylasilanlar):
+    """Carousel sırası (kullanıcı, 14.12.2026): önce hiç paylaşılmamış yeni ilanlar, sonra Göktürk'teki diğer ilanlar,
+    sonra Göktürk dışı (kurallar.json oncelikli_bolgeler sırasıyla, ör. Kemerburgaz, sonra diğerleri). Grup içinde no büyükten küçüğe."""
+    ilk = lambda p: 0 if int(p["no"]) not in paylasilanlar else 1
+    return sorted(liste, key=lambda p: (ilk(p), oncelik(p), -int(p["no"])))
 
 
 def kurallar():
@@ -459,7 +481,9 @@ def main():
     out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(KOK, "out")
     veri = json.load(open(os.path.join(KOK, "portfoy_veri.json"), encoding="utf-8"))
     yol = os.path.join(KOK, "onceki_bulten.json")
-    paylasilanlar = set(json.load(open(yol, encoding="utf-8")).get("paylasilanlar", [])) if os.path.exists(yol) else set()
+    onceki = json.load(open(yol, encoding="utf-8")) if os.path.exists(yol) else {}
+    paylasilanlar = set(onceki.get("paylasilanlar", []))
+    gecmis_tum = onceki.get("paylasim_gecmisi", {})
     kok = os.path.join(out, f"Portföy Bülteni {veri['bulten_tarihi']}")
     secim = {}
     for durum, klasor in (("Satılık", "satilik"), ("Kiralık", "kiralik")):
@@ -471,7 +495,8 @@ def main():
             bul = {int(p["no"]): p for p in tum}
             liste = [bul[n] for n in manuel if n in bul]
         else:
-            liste = sec(tum, paylasilanlar, veri["bulten_tarihi"] + durum)
+            gecmis = {t: set(d.get(durum, [])) for t, d in gecmis_tum.items()}
+            liste = sec(tum, paylasilanlar, veri["bulten_tarihi"] + durum, gecmis)
         k = os.path.join(kok, klasor)
         os.makedirs(k, exist_ok=True)
         sayfalar = [("01_kapak", kapak(durum, liste, veri["hafta"]))]
