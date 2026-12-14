@@ -1,7 +1,29 @@
 {
- "bulten_tarihi": "7 Aralık 2026",
- "hafta": "7–13 Aralık 2026",
+ "bulten_tarihi": "14 Aralık 2026",
+ "hafta": "14–20 Aralık 2026",
  "portfoyler": [
+  {
+   "no": 488810,
+   "durum": "Satılık",
+   "tur": "Daire",
+   "baslik": "Mimarsinan'da Çatı Dubleksi",
+   "mahalle": "Mimarsinan",
+   "ilce": "Eyüpsultan",
+   "fiyat": 10500000,
+   "oda": "2+1",
+   "brut": 100,
+   "net": 80,
+   "kat": "4",
+   "ozellik": "Doğa manzaralı · Krediye uygun",
+   "kiracili": false,
+   "kira_ay": null,
+   "kira_tahmini": false,
+   "foto": "fced7d9c-c6dc-4722-8afc-c715ac9d2d73.jpg",
+   "danisman": "Bilgen Hançer",
+   "url": "https://www.altinemlakgokturk.com/tr/ilan/satilik/daire/istanbul/eyupsultan/eyupsultan-mimarsinanda-satilik-21-doga-manzarali-cati-dubleksi-488810",
+   "yeni": true,
+   "foto_url": "https://cdnc.re-os.com/property/fced7d9c-c6dc-4722-8afc-c715ac9d2d73.jpeg"
+  },
   {
    "no": 488630,
    "durum": "Kiralık",
@@ -21,7 +43,7 @@
    "foto": "3c01631f-bca5-47f4-96c4-3b3369a11804.jpg",
    "danisman": "Aylin Ketrin Nerdenyan",
    "url": "https://www.altinemlakgokturk.com/tr/ilan/kiralik/daire/istanbul/sisli/sisli-feriloft-residence-ebeveyn-banyolu-21-kiralik-daire-488630",
-   "yeni": true,
+   "yeni": false,
    "foto_url": "https://cdnc.re-os.com/property/3c01631f-bca5-47f4-96c4-3b3369a11804.jpg"
   },
   {
@@ -43,7 +65,7 @@
    "foto": "19b846c1-dd1f-4a88-bcb6-cde5d63e0cd3.jpg",
    "danisman": "Ömer Yurdaün",
    "url": "https://www.altinemlakgokturk.com/tr/ilan/kiralik/daire/istanbul/eyupsultan/gokturk-merkezde-metroya-yakin-21-ters-dubleks-488636",
-   "yeni": true,
+   "yeni": false,
    "foto_url": "https://cdnc.re-os.com/property/19b846c1-dd1f-4a88-bcb6-cde5d63e0cd3.png"
   },
   {
@@ -87,7 +109,7 @@
    "foto": "a22e5c33-1015-4a6b-a815-906b092b9a6e.jpg",
    "danisman": "Mustafa Koçak",
    "url": "https://www.altinemlakgokturk.com/tr/ilan/satilik/daire/istanbul/eyupsultan/gokturk-pruva-sitesinde-3-cepheli-cift-balkonlu-41-satilik-daire-488486",
-   "yeni": true,
+   "yeni": false,
    "foto_url": "https://cdnc.re-os.com/property/a22e5c33-1015-4a6b-a815-906b092b9a6e.jpg"
   },
   {
@@ -109,7 +131,7 @@
    "foto": "7458eb81-a912-4e80-bbf3-2dc6ed65e926.jpg",
    "danisman": "Kübra Söğüt",
    "url": "https://www.altinemlakgokturk.com/tr/ilan/satilik/daire/istanbul/eyupsultan/gokturk-aura-cityde-dogayla-ic-ice-ayricalikli-bir-yasam-488483",
-   "yeni": true,
+   "yeni": false,
    "foto_url": "https://cdnc.re-os.com/property/7458eb81-a912-4e80-bbf3-2dc6ed65e926.png"
   },
   {
@@ -153,7 +175,7 @@
    "foto": "f302d7f3-6693-49e0-9b70-19d7e0f2f5de.jpg",
    "danisman": "Barış Şahin",
    "url": "https://www.altinemlakgokturk.com/tr/ilan/satilik/daire/istanbul/kagithane/kagithane-caglayanda-aydinlik-31-satilik-daire-95m2-488297",
-   "yeni": true,
+   "yeni": false,
    "foto_url": "https://cdnc.re-os.com/property/f302d7f3-6693-49e0-9b70-19d7e0f2f5de.jpg"
   },
   {
@@ -175,7 +197,7 @@
    "foto": "bbecf22f-2fac-452f-8660-5cfe07a379a4.jpg",
    "danisman": "Fetih Sülün",
    "url": "https://www.altinemlakgokturk.com/tr/ilan/kiralik/daire/istanbul/eyupsultan/eyupsultan-guzeltepede-kiralik-31-sifir-daire-130-m2-sehir-manzarali-ve-merkezi-konumda-488459",
-   "yeni": true,
+   "yeni": false,
    "foto_url": "https://cdnc.re-os.com/property/bbecf22f-2fac-452f-8660-5cfe07a379a4.jpeg"
   },
   {
@@ -197,7 +219,7 @@
    "foto": "852ce7c3-0718-4e94-85e0-1d009c706732.jpg",
    "danisman": "Kübra Söğüt",
    "url": "https://www.altinemlakgokturk.com/tr/ilan/satilik/villa/istanbul/eyupsultan/kemerlife-21de-satilik-41-villa-tadinda-bahce-dubleksi-488456",
-   "yeni": true,
+   "yeni": false,
    "foto_url": "https://cdnc.re-os.com/property/852ce7c3-0718-4e94-85e0-1d009c706732.png"
   },
   {
