@@ -393,7 +393,9 @@ def aciklama(durum, liste, hafta):
         return s
 
     say = lambda t: len(t.encode("utf-16-le")) // 2
-    for seviye in (0, 1, 2, 3):                 # ilan linki yasal zorunluluk: kısaltılan özet, link değil
+    for seviye in (0, 1, 2, 3, 4):              # ilan linki yasal zorunluluk: kısaltılan özet, link değil
+        if seviye == 4:                         # en son çare: tarih satırı (kapakta zaten yazıyor) çıkar
+            ust = [x for x in ust if not x.startswith("📅")]
         if seviye == 3:                         # son çare: tekrar eden site satırı ve "kaydırarak" satırı çıkar
             ust = [x for x in ust if not x.startswith("Kaydırarak")]
             alt = [x for x in alt if not x.startswith("Diğer tüm portföylerimiz")]
