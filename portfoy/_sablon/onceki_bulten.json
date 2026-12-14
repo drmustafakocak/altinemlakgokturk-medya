@@ -1,7 +1,8 @@
 {
  "aciklama": "son_bulten_nolar: son bültene giren ilanlar ('yeni' etiketi bu listede olmayan, sitede yeni görülen ilanlara verilir). paylasilanlar: Instagram'da en az bir kez PAYLAŞILMIŞ tüm portföy no'ları (birikimli); seçimde hiç paylaşılmamışlar önceliklidir. Her yayından sonra güncellenir. paylasim_gecmisi: her yayın tarihinde seri başına paylaşılan no'lar (Instagram açıklamalarından; arka arkaya paylaşım dengesi için). Her yayından sonra eklenir.",
- "yayin_tarihi": "2026-12-07",
+ "yayin_tarihi": "2026-12-14",
  "son_bulten_nolar": [
+  488810,
   488630,
   488636,
   487274,
@@ -23,6 +24,14 @@
   484595
  ],
  "paylasilanlar": [
+  488810,
+  488636,
+  488630,
+  488486,
+  488483,
+  488459,
+  488456,
+  488297,
   488255,
   487945,
   487630,
@@ -36,14 +45,7 @@
   484595,
   484036,
   478007,
-  467387,
-  488486,
-  488483,
-  488456,
-  488297,
-  488636,
-  488630,
-  488459
+  467387
  ],
  "paylasim_gecmisi": {
   "2026-11-16": {
@@ -103,6 +105,26 @@
     488297,
     487415,
     485811
+   ],
+   "Kiralık": [
+    488636,
+    484595,
+    488630,
+    488459,
+    487528,
+    487107
+   ]
+  },
+  "2026-12-14": {
+   "Satılık": [
+    488810,
+    488486,
+    488483,
+    487630,
+    484984,
+    488255,
+    487274,
+    484036
    ],
    "Kiralık": [
     488636,
