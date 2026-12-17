@@ -1,0 +1,46 @@
+{
+  "cumartesi": "2026-12-19",
+  "hazirlanma": "2026-12-17 (Perşembe görevi)",
+  "oneriler": [
+    {
+      "sira": 1,
+      "baslik": "Ev alıp satarken DASK'ta yeni kural: Poliçe artık alıcıya devredilmiyor, satıcı kalan primi geri isteyebiliyor",
+      "kategori": "Genel",
+      "neden_simdi": "SEDDK düzenlemesi haberlere göre 21 Ağustos 2026 Resmî Gazete'de yayımlandı, 5 Eylül 2026'da yürürlüğe girdi. Yıl sonu alım-satım yoğunluğunda alıcı ve satıcıların çoğu yeni kuralı bilmiyor: satışta eski poliçe tapudaki tescil tarihiyle sona eriyor, alıcı kendi adına yeni poliçe yaptırıyor, satıcı kalan günlerin primi için sigorta şirketine/acenteye başvuruyor (iade otomatik değil). Miras gibi satış dışı devirlerde poliçe yeni hak sahibiyle devam ediyor (15 gün içinde bildirim). Önceki haftalarda RG tarihi net olmadığı için elenmişti; artık üç kaynak aynı tarihi veriyor.",
+      "format": "reels",
+      "kaynaklar": [
+        "https://bigpara.hurriyet.com.tr/haberler/konut-haberleri/milyonlarca-ev-sahibini-ilgilendiriyor-tapuda-yeni-donem-basvuran-parasini-geri-alacak_ID102235903/",
+        "https://www.dunya.com/ekonomi/dask-sistemi-degisiyor-evini-satanlara-prim-iadesi-geliyor-haberi-838723",
+        "https://www.cnbce.com/haberler/dask-police-devri-kaldirildi-mi-seddkdan-konut-satislarinda-dask-karari-g35521"
+      ],
+      "dogrulanacak": "Resmî Gazete'deki SEDDK düzenlemesinin adı/sayısı ve metni (resmigazete.gov.tr, dask.gov.tr, seddk.gov.tr); alıcının poliçeyi tapudan ÖNCE mi SONRA mı yaptırması gerektiği (kaynaklar çelişkili: Dünya/Bigpara tapu öncesi kontrol, CNBC-e tescil sonrası) — netleşmezse kesin ifade kullanılmayacak."
+    },
+    {
+      "sira": 2,
+      "baslik": "Kira depozitosu: Yasal sınır kaç ay, nereye yatırılır, ev satılınca kim iade eder?",
+      "kategori": "Mal sahibi–kiracı",
+      "neden_simdi": "Kalıcı değeri yüksek, ev sahibi–kiracı arasında en sık anlaşmazlık konusu; iki kez önerildi ama işlenmedi. Güncel dayanak: Yargıtay 3. Hukuk Dairesi'nin kanun yararına bozma kararı 1 Eylül 2026 Resmî Gazete'de yayımlandı (haberlere göre): ev satıldığında eski malik, depozitoyu yeni malike devrettiğini ispat edemezse iade yükümlülüğü sürüyor. TBK m.342: konut ve çatılı işyerinde güvence en fazla 3 aylık kira; para vadeli tasarruf hesabına yatırılır.",
+      "format": "reels",
+      "kaynaklar": [
+        "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+        "https://ntv.com.tr/gundem/yargitaydan-kira-depozitosu-karari-ev-sahibi-ispat-etmeli-1739787",
+        "https://www.ensonhaber.com/yargitaydan-kira-depozitosu-karari-evi-satan-ev-sahibi-depozitoyu-yeni-malike-devrettigini-h1562205"
+      ],
+      "dogrulanacak": "TBK m.342 metni birebir; Yargıtay kararının esas/karar no ve RG (1 Eylül 2026) yayımı resmigazete.gov.tr'den; döviz/altın depozito ve mahsup konuları yalnızca resmî metinden doğrulanırsa."
+    },
+    {
+      "sira": 3,
+      "baslik": "Kışın evde 5 kontrol: Kombi bakımı, baca, havalandırma ve karbonmonoksit",
+      "kategori": "Teknik",
+      "neden_simdi": "Aralık, ısınma sezonunun en yoğun dönemi; dağıtım şirketlerinin her kış yinelediği kombi/baca bakımı ve havalandırma uyarıları. Ev sahibi, kiracı ve site sakinlerine pratik, kalıcı bilgi; kategori çeşitliliği (son yayınlar Hukuki ve Mal sahibi–kiracı).",
+      "format": "reels",
+      "kaynaklar": [
+        "https://www.ntv.com.tr/turkiye/igdastan-kombi-ve-baca-temizligi-uyarisi,pCX00I7xNkKwLkMSf8lj2w",
+        "https://www.ekonomim.com/ekonomi/kombi-ve-isitma-cihazlarina-duzenli-bakim-oneriliyor-haberi-845183"
+      ],
+      "dogrulanacak": "İGDAŞ'ın resmî güvenlik önerileri (igdas.istanbul); haberlerdeki tasarruf yüzdeleri doğrulanmadıkça kullanılmayacak; kiracı/ev sahibi sorumluluk yorumu yapılmayacak."
+    }
+  ],
+  "elenenler": "İstanbul kiralık sosyal konut yönetmeliği (4 Aralık 2026 RG 33450): başvurular 14–25 Eylül'de kapandı, ilk etapta Eyüpsultan yok, kura tarihi belirsiz. Kentsel dönüşümde salt çoğunluk/tek malik (Şubat 2026, güncel değil). 2027 Yıllık Programı kentsel dönüşüm hedefleri (henüz düzenleme yok). 2027 emlak vergisi/tapu harcı ve kira geliri istisnası (yeniden değerleme konuları daha önce reddedildi). Aralık kira artış oranı %31,13 (daha önce reddedildi). Turizm amaçlı kiralama yönetmeliği (Ekim 2026, kısa süreli kiralama; bölge kitlesi için dar). Kamu Konutları Yönetmeliği değişikliği (10 Aralık 2026; lojman, ilgisiz). Göktürk–Kemerburgaz ulaşım/proje: son 10 günde doğrulanabilir yeni gelişme bulunamadı.",
+  "not": "Son yayınlar: 21.11 Hukuki, 28.11 Mal sahibi–kiracı, 12.12 Hukuki (05.12 atlandı). Önerilerin hiçbiri gecmis.json'da son 8 haftada yok. Kalıcı karar gereği format Reels."
+}
