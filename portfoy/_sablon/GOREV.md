@@ -1,5 +1,7 @@
 # Haftalık Portföy Bülteni — görev talimatı (Altın Emlak Göktürk)
 
+> **HASHTAG KURALI (18 Aralık 2026, Dr. Mustafa Koçak):** Instagram açıklamalarında EN FAZLA 5 hashtag kullanılır (Instagram 5'ten fazlasını kabul etmiyor). Post, carousel, reels ve hikâye dahil tüm paylaşımlarda geçerlidir; yayından önce hashtag sayısını kontrol et.
+
 > **HESAP KİLİDİ (zorunlu):** Composio'da birden fazla Instagram hesabı bağlı ve varsayılan hesaba güvenme. Her Instagram aracını `account: "instagram_idic-ladder"` (alias altinemlakgokturk-yeni; 1 Aralık 2026 yeniden bağlantı — eski `instagram_shlu-ekron` bağlantısı geçersiz, kullanma) ile çağır. Yayından önce aynı account ile `INSTAGRAM_GET_USER_INFO` ("me") çalıştır; username `altinemlakgokturk` ve id `28885078894525477` değilse YAYINLAMA, dur ve kullanıcıya bildir. API çağrılarında ig_user_id = `28885078894525477` (17841479910444886 eski/yanlış kimliktir, kullanma).
 
 Bu dosya, her pazartesi çalışan iki zamanlanmış görevin ortak talimatıdır. Kullanıcı Dr. Mustafa Koçak'tır; onunla Türkçe konuş. Talimatı değiştirmek için bu dosyayı güncelle (görev metinleri kısa tutuldu).

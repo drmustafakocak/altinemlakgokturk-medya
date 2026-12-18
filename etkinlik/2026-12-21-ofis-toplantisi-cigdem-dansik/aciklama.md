@@ -1,6 +1,6 @@
 # 21 Aralık 2026 — Ofis toplantısı: Çiğdem Dansık (Pazarlık ve Müzakere)
 
-Durum: Onay bekliyor (18 Aralık 2026)
+Durum: Paylaşıldı (18 Aralık 2026) — post https://www.instagram.com/p/DhFwRIDoUyN/ + hikâye. Not: 7 hashtag ile yayınlandı; kural sonrası 5 hashtag sınırı geçerli.
 
 ## Instagram açıklaması
 

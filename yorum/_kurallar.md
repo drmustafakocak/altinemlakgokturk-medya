@@ -1,5 +1,7 @@
 # Haftanın Yorumu — çalışma kuralları
 
+> **HASHTAG KURALI (18 Aralık 2026, Dr. Mustafa Koçak):** Instagram açıklamalarında EN FAZLA 5 hashtag kullanılır (Instagram 5'ten fazlasını kabul etmiyor). Post, carousel, reels ve hikâye dahil tüm paylaşımlarda geçerlidir; yayından önce hashtag sayısını kontrol et.
+
 - Her hafta 1 yorum; post (3:4) + hikaye (9:16). Carousel yok.
 - Tasarım: sarı zemin (#F3BD48), siyah tipografi, altta siyah bantta Altın Emlak Göktürk logosu ve altinemlakgokturk.com. Üstte yalnızca "HAFTANIN YORUMU" (numara yok).
 - Görselde müşterinin yalnızca ad ve soyad baş harfleri yazılır (ör. "M. Ç."). Açıklamada da isim kullanılmaz.
