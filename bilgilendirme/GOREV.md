@@ -1,5 +1,7 @@
 # Cumartesi Bilgilendirme Serisi — görev talimatı (Altın Emlak Göktürk)
 
+> **SERİ DURDURULDU (18 Aralık 2026, Dr. Mustafa Koçak):** "Bundan sonra Cumartesi günleri tavsiyede bulunma." Perşembe, Cuma ve Cumartesi zamanlanmış görevleri duraklatıldı. Kullanıcı açıkça yeniden başlatmadıkça konu önerme, taslak hazırlama veya yayın yapma.
+
 > **HESAP KİLİDİ (zorunlu):** Composio'da birden fazla Instagram hesabı bağlı ve varsayılan hesaba güvenme. Her Instagram aracını `account: "instagram_demob-trout"` (alias altinemlakgokturk; 12.12.2026 itibarıyla geçerli — eski `instagram_idic-ladder` ve `instagram_shlu-ekron` artık listede yok) ile çağır. Hesap kimliği yine değişmişse `COMPOSIO_MANAGE_CONNECTIONS` list ile username `altinemlakgokturk` / id `28885078894525477` olan bağlantıyı bul. Yayından önce aynı account ile `INSTAGRAM_GET_USER_INFO` ("me") çalıştır; username `altinemlakgokturk` ve id `28885078894525477` değilse YAYINLAMA, dur ve kullanıcıya bildir. API çağrılarında ig_user_id = `28885078894525477` (17841479910444886 eski/yanlış kimliktir, kullanma).
 
 Bu dosya üç zamanlanmış görevin (Perşembe / Cuma / Cumartesi) ortak talimatıdır. Kullanıcı Dr. Mustafa Koçak; onunla Türkçe konuş. Kalıcı bir istek gelirse bu dosyayı güncelle.
