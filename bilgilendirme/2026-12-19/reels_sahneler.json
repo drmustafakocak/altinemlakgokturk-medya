@@ -1,0 +1,47 @@
+{
+  "etiket": "DASK'TA YENİ KURAL",
+  "uyari": "Bilgilendirme amaçlıdır; hukuki/mali danışmanlık yerine geçmez.",
+  "sahneler": [
+    {
+      "metin": "Evinizi satarken DASK poliçenizi alıcıya devredebileceğinizi mi düşünüyorsunuz? Artık öyle değil, kural değişti.",
+      "ekran": "DEVİR YOK",
+      "video": "klipler/01.mp4",
+      "arama": "sabit/dron: modern konut sitesi dış cephe, dikey (logo/marka/yüz yok)",
+      "aday_klipler": []
+    },
+    {
+      "metin": "Birincisi, konut satıldığında satıcının poliçesi, tapudaki tescil tarihiyle birlikte sona eriyor.",
+      "ekran": "01 · POLİÇE SONA ERİYOR",
+      "video": "klipler/02.mp4",
+      "arama": "masada evrak imzalama, yakın plan, sabit çekim (yabancı para görünmesin)",
+      "aday_klipler": []
+    },
+    {
+      "metin": "İkincisi, alıcı kendi adına yeni poliçe yaptırıyor. Tapu müdürlüğü, yeni malik adına poliçe olup olmadığını kontrol ediyor.",
+      "ekran": "02 · ALICI: YENİ POLİÇE",
+      "video": "klipler/03.mp4",
+      "arama": "anahtar teslimi / yeni ev kapısı açılıyor, sabit çekim",
+      "aday_klipler": []
+    },
+    {
+      "metin": "Üçüncüsü, satıcıysanız kalan primi unutmayın. İşlemeyen günlere ait prim, başvuru üzerine poliçeyi yaptıran kişiye geri veriliyor.",
+      "ekran": "03 · PRİM İADESİ",
+      "video": "klipler/04.mp4",
+      "arama": "telefonda/dizüstünde form doldurma, sabit masa çekimi (para görünmesin)",
+      "aday_klipler": []
+    },
+    {
+      "metin": "Dördüncüsü, satış dışındaki değişikliklerde poliçe devam ediyor. Yeni hak sahibi, {15|on beş} gün içinde sigorta şirketine bildirmeli.",
+      "ekran": "04 · 15 GÜN",
+      "video": "klipler/05.mp4",
+      "arama": "dron: yerleşim alanı ve yeşillik, yavaş sabit hareket",
+      "aday_klipler": []
+    },
+    {
+      "metin": "Altın Emlak Göktürk olarak, Göktürk ve Kemerburgaz'da alım satım sürecinde DASK adımlarını da sizinle birlikte planlıyoruz.",
+      "video": "klipler/06.mp4",
+      "arama": "dron: villa/konut sitesi yeşillik içinde, gün batımı",
+      "aday_klipler": []
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "yayin_tarihi": "2026-12-19",
+  "konu": "Ev alıp satarken DASK'ta yeni kural: Poliçe artık alıcıya devredilmiyor, satıcı kalan primi geri isteyebiliyor",
+  "kategori": "Genel",
+  "format": "reels",
+  "etiket": "DASK'TA YENİ KURAL",
+  "seri": "BİLGİ NOTU",
+  "sayfalar": [
+    {
+      "tip": "kapak",
+      "ust": "Ev alıp satarken",
+      "ust2": "DASK'ta yeni kural",
+      "buyuk": [
+        "Devir yok"
+      ],
+      "alt": "Satışta poliçe sona eriyor, alıcı yeni poliçe yaptırıyor",
+      "aciklama": "Göktürk ve Kemerburgaz'da konut alacak ya da satacaklar için Zorunlu Deprem Sigortası'ndaki yeni uygulamanın kısa özeti."
+    },
+    {
+      "tip": "madde",
+      "no": "01",
+      "baslik": "Satışta poliçe alıcıya geçmiyor",
+      "vurgu": "5 Eylül 2026'dan beri",
+      "metin": "Konut satıldığında satıcının Zorunlu Deprem Sigortası (DASK) poliçesi **tapudaki tescil tarihi itibarıyla sona eriyor.** Eskisi gibi alıcıya devredilmiyor.",
+      "not": "Değişiklik 21 Ağustos 2026 tarihli Resmî Gazete'de yayımlandı, 15 gün sonra yürürlüğe girdi.",
+      "grafik": {
+        "tip": "akis",
+        "adimlar": [
+          "Satış tapuda tescil edilir",
+          "Satıcının poliçesi sona erer",
+          "Alıcı kendi poliçesini yaptırır"
+        ]
+      }
+    },
+    {
+      "tip": "madde",
+      "no": "02",
+      "baslik": "Alıcı: kendi adına yeni poliçe",
+      "vurgu": "Tapuda kontrol",
+      "metin": "Tapu müdürlüğü, devir işleminde **yeni malik adına bir DASK poliçesi** olup olmadığını kontrol ediyor.",
+      "not": "Tapu randevusundan önce sigorta şirketiniz ya da acentenizle görüşüp poliçeyi zamanında hazırlayın.",
+      "grafik": {
+        "tip": "kontrol",
+        "maddeler": [
+          [
+            "Yeni poliçe",
+            "Alıcının kendi adına düzenlenir."
+          ],
+          [
+            "Tapu kontrolü",
+            "Yeni malik adına poliçe var mı?"
+          ]
+        ]
+      }
+    },
+    {
+      "tip": "madde",
+      "no": "03",
+      "baslik": "Satıcı: kalan prim için başvurun",
+      "vurgu": "Prim iadesi",
+      "metin": "İşlemeyen günlere ait ödenmiş prim, **başvuru üzerine** poliçeyi yaptıran kişiye (sigorta ettirene) geri veriliyor.",
+      "not": "Başvuru için poliçenizi düzenleyen sigorta şirketi ya da acenteyle görüşün.",
+      "grafik": {
+        "tip": "akis",
+        "adimlar": [
+          "Satış tescil edilir",
+          "Satıcı başvurur",
+          "İşlemeyen günlerin primi iade edilir"
+        ]
+      }
+    },
+    {
+      "tip": "madde",
+      "no": "04",
+      "baslik": "Satış dışındaki değişikliklerde poliçe sürüyor",
+      "vurgu": "15 gün içinde bildirim",
+      "metin": "Satış ve muadili işlemler dışındaki hâllerde sözleşme **yeni hak sahibiyle devam ediyor.**",
+      "not": "Yeni hak sahibi, sözleşmeyi öğrendiği tarihten itibaren 15 gün içinde sigorta şirketine bildirir; şirket ya da acente 24 saat içinde zeyilli poliçeyi verir.",
+      "grafik": {
+        "tip": "kontrol",
+        "maddeler": [
+          [
+            "15 gün",
+            "Değişikliği sigorta şirketine bildirin."
+          ],
+          [
+            "24 saat",
+            "Zeyilli poliçe size verilir."
+          ]
+        ]
+      }
+    },
+    {
+      "tip": "son",
+      "baslik": [
+        "DASK'ı satış",
+        "planına ekleyin."
+      ],
+      "metin": "Göktürk ve Kemerburgaz'da alım-satım sürecinde DASK'ı da tapu öncesi kontrol listemize ekliyor, adımları baştan netleştiriyoruz.",
+      "kaynak": "Kaynak: Zorunlu Deprem Sigortası Genel Şartlarında Değişiklik Yapılmasına Dair Genel Şartlar (RG 21.08.2026, sayı 33347). Bilgilendirme amaçlıdır; hukuki/mali danışmanlık yerine geçmez."
+    }
+  ],
+  "aciklama": "Ev satarken DASK poliçesini alıcıya devretmek artık mümkün değil. 🏠\n\n5 Eylül 2026'dan bu yana Zorunlu Deprem Sigortası'nda (DASK) satış hâlinde yeni bir uygulama var. Alıcı da satıcı da tapu gününden önce bu adımları bilmeli.\n\nBilmeniz gerekenler:\n• Konut satıldığında satıcının poliçesi tapudaki tescil tarihi itibarıyla sona eriyor; alıcıya devredilmiyor\n• Alıcı kendi adına yeni poliçe yaptırıyor; tapu müdürlüğü yeni malik adına poliçe olup olmadığını kontrol ediyor\n• İşlemeyen günlere ait ödenmiş prim, başvuru üzerine sigorta ettirene geri veriliyor\n• Satış ve muadili işlemler dışındaki hâllerde poliçe yeni hak sahibiyle devam ediyor; değişiklik 15 gün içinde sigorta şirketine bildiriliyor, zeyilli poliçe 24 saat içinde veriliyor\n\nGöktürk ve Kemerburgaz'da alım-satım sürecinizde DASK adımlarını da birlikte planlayalım.\n\n📞 0532 464 75 19\n🌐 altinemlakgokturk.com\n\nKaynak: Zorunlu Deprem Sigortası Genel Şartlarında Değişiklik Yapılmasına Dair Genel Şartlar (Resmî Gazete, 21.08.2026, sayı 33347). Bu paylaşım bilgilendirme amaçlıdır; hukuki/mali danışmanlık yerine geçmez. Poliçe ve iade işlemleri için sigorta şirketinize ya da acentenize danışın.\n\n#dask #depremsigortası #evsatışı #tapu #göktürk #kemerburgaz #eyüpsultan #altinemlakgokturk #altınemlak",
+  "kaynaklar": [
+    "https://www.akdenizbelbir.gov.tr/mevzuat/3955",
+    "https://www.resmigazete.gov.tr/eskiler/2026/08/20260821-11.htm",
+    "https://www.subeacmak.com/zorunlu-deprem-sigortasi-genel-sartlarinda-degisiklik/",
+    "https://www.sigortaninsesi.com/haber/zorunlu-deprem-sigortasi-menfaat-sahibinin-degismesi-yeni-kurallar",
+    "https://haber.doviz.com/gundem-haberleri/resmi-gazete-de-yayimlandi-zorunlu-deprem-sigortasi-nda-yeni-donem-basliyor/916912",
+    "https://www.ekonomim.com/sektorler/emlak/ev-alip-satacaklar-dikkat-zorunlu-deprem-sigortasinda-yeni-donem-haberi-913395",
+    "https://handansayanozgul.av.tr/ev-satisinda-dask-devri/"
+  ]
+}
