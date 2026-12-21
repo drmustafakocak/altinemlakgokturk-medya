@@ -1,0 +1,8 @@
+{
+ "commands": [
+  {
+   "payload": "{\"action\": \"draft\", \"body_file\": \"mukemmeliyetcilik.html\", \"body_sha\": \"17d1d3f35781bfd5256873c5cc658d76c1d01538592c189adfdc08548f41964c\", \"category\": \"Kendini sabote etme\", \"cover_alt\": \"Krem zemin üzerinde 'Mükemmeliyetçilik, görünmemenin en kibar yolu.' yazan Çiğdemle Koçluk blog kapağı\", \"cover_file\": \"mukemmeliyetcilik.webp\", \"excerpt\": \"Mükemmeliyetçilik yüksek standart gibi görünür; altında çoğu zaman eleştirilme korkusu yatar. Nedir, nasıl anlaşılır ve onunla nasıl baş edilir?\", \"id\": \"20261221-103037-draft-mukemmeliyetcilik\", \"meta_description\": \"Mükemmeliyetçilik nedir, nereden gelir, nasıl anlaşılır? Erteleme ve iç eleştirmenle bağını gör; kusursuzluk yerine \\\"yeterince iyi\\\"yi seçmek için 5 adım.\", \"meta_title\": \"Mükemmeliyetçilik Nedir? Nasıl Baş Edilir? | Çiğdemle Koçluk\", \"slug\": \"mukemmeliyetcilik\", \"title\": \"Mükemmeliyetçilik: Kusursuz olmaya çalışırken neyi kaçırıyorsun?\"}",
+   "sig": "c1a50442ed410a0285fc59011b57b49fb8b424792d11f5bb6069ccb729421d57"
+  }
+ ]
+}
