@@ -1,7 +1,7 @@
 {
  "mod": "bulut",
- "durum": "onay_bekliyor",
- "saat": "2026-12-21 08:50 (İstanbul)",
+ "durum": "yayinlandi",
+ "saat": "2026-12-21 09:02 (İstanbul)",
  "veri_commit": "55c6090da545429cde6bee424f7437ac4cf80adc",
  "secim": {
   "Satılık": [
@@ -105,5 +105,10 @@
     "session_scope/ok_oceGlO_ln9pS/pr_YY8KF9_U-16L/trs_GxQCPJampuy_/files/m0fah8ih7k2d"
    ]
   ]
- }
+ },
+ "instagram": {
+  "Satılık": "https://www.instagram.com/p/DhMxyuxFVKV/",
+  "Kiralık": "https://www.instagram.com/p/DhMx32eEa9m/"
+ },
+ "hesap": "instagram_demob-trout"
 }
