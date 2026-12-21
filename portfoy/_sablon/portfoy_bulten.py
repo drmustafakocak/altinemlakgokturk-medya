@@ -28,9 +28,10 @@ SITE = "altinemlakgokturk.com"
 BAND_Y = 1296
 M = 56                                 # kenar boşluğu
 HASHTAG = {
-    "Satılık": "#satılıkdaire #satılıkev #gayrimenkul #emlak #istanbul #altinemlakgokturk #altınemlak",
-    "Kiralık": "#kiralıkdaire #kiralıkev #gayrimenkul #emlak #istanbul #altinemlakgokturk #altınemlak",
+    "Satılık": "#satılıkdaire #satılıkev #gayrimenkul #istanbul #altinemlakgokturk",
+    "Kiralık": "#kiralıkdaire #kiralıkev #gayrimenkul #istanbul #altinemlakgokturk",
 }
+assert all(len(v.split()) <= 5 for v in HASHTAG.values()), "Instagram: en fazla 5 hashtag"  # kullanıcı, 18.12.2026
 UNVAN = {"Mustafa Koçak": ("Dr. Mustafa Koçak", "İnşaat Yük. Mühendisi / Broker"),
          "Ahmet Koçak": ("Ahmet Koçak", "Broker")}
 
