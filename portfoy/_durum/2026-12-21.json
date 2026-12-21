@@ -1,1 +1,109 @@
-{"mod": "bulut", "durum": "hazirlaniyor", "saat": "2026-12-21 08:42 UTC"}
+{
+ "mod": "bulut",
+ "durum": "onay_bekliyor",
+ "saat": "2026-12-21 08:50 (İstanbul)",
+ "veri_commit": "55c6090da545429cde6bee424f7437ac4cf80adc",
+ "secim": {
+  "Satılık": [
+   489388,
+   489805,
+   489367,
+   489073,
+   488456,
+   487945,
+   487415,
+   485811
+  ],
+  "Kiralık": [
+   489322,
+   488636,
+   484595,
+   488630,
+   488459,
+   487528,
+   487107
+  ]
+ },
+ "s3": {
+  "satilik": [
+   [
+    "01_kapak.jpg",
+    "session_scope/ok_oceGlO_ln9pS/pr_YY8KF9_U-16L/trs_GxQCPJampuy_/files/mnqqa8yv5w8y"
+   ],
+   [
+    "02_portfoy_489388.jpg",
+    "session_scope/ok_oceGlO_ln9pS/pr_YY8KF9_U-16L/trs_GxQCPJampuy_/files/eb30d1kmmf4n"
+   ],
+   [
+    "03_portfoy_489805.jpg",
+    "session_scope/ok_oceGlO_ln9pS/pr_YY8KF9_U-16L/trs_GxQCPJampuy_/files/0e1csaz7tw6m"
+   ],
+   [
+    "04_portfoy_489367.jpg",
+    "session_scope/ok_oceGlO_ln9pS/pr_YY8KF9_U-16L/trs_GxQCPJampuy_/files/04c2dj27nyfx"
+   ],
+   [
+    "05_portfoy_489073.jpg",
+    "session_scope/ok_oceGlO_ln9pS/pr_YY8KF9_U-16L/trs_GxQCPJampuy_/files/zd40lfu56avz"
+   ],
+   [
+    "06_portfoy_488456.jpg",
+    "session_scope/ok_oceGlO_ln9pS/pr_YY8KF9_U-16L/trs_GxQCPJampuy_/files/m6wuxs8p3xxf"
+   ],
+   [
+    "07_portfoy_487945.jpg",
+    "session_scope/ok_oceGlO_ln9pS/pr_YY8KF9_U-16L/trs_GxQCPJampuy_/files/r2cjr016wq2n"
+   ],
+   [
+    "08_portfoy_487415.jpg",
+    "session_scope/ok_oceGlO_ln9pS/pr_YY8KF9_U-16L/trs_GxQCPJampuy_/files/mcsbf8kc9p4x"
+   ],
+   [
+    "09_portfoy_485811.jpg",
+    "session_scope/ok_oceGlO_ln9pS/pr_YY8KF9_U-16L/trs_GxQCPJampuy_/files/eo68dggn6ezt"
+   ],
+   [
+    "10_son_kapak.jpg",
+    "session_scope/ok_oceGlO_ln9pS/pr_YY8KF9_U-16L/trs_GxQCPJampuy_/files/ijdquzx78c6w"
+   ]
+  ],
+  "kiralik": [
+   [
+    "01_kapak.jpg",
+    "session_scope/ok_oceGlO_ln9pS/pr_YY8KF9_U-16L/trs_GxQCPJampuy_/files/o84qaaettrw3"
+   ],
+   [
+    "02_portfoy_489322.jpg",
+    "session_scope/ok_oceGlO_ln9pS/pr_YY8KF9_U-16L/trs_GxQCPJampuy_/files/5xyp772hr25y"
+   ],
+   [
+    "03_portfoy_488636.jpg",
+    "session_scope/ok_oceGlO_ln9pS/pr_YY8KF9_U-16L/trs_GxQCPJampuy_/files/nyq27anbkm58"
+   ],
+   [
+    "04_portfoy_484595.jpg",
+    "session_scope/ok_oceGlO_ln9pS/pr_YY8KF9_U-16L/trs_GxQCPJampuy_/files/g2tr9sljm5fi"
+   ],
+   [
+    "05_portfoy_488630.jpg",
+    "session_scope/ok_oceGlO_ln9pS/pr_YY8KF9_U-16L/trs_GxQCPJampuy_/files/xrv4qaj0feto"
+   ],
+   [
+    "06_portfoy_488459.jpg",
+    "session_scope/ok_oceGlO_ln9pS/pr_YY8KF9_U-16L/trs_GxQCPJampuy_/files/nicn9t3wpn8e"
+   ],
+   [
+    "07_portfoy_487528.jpg",
+    "session_scope/ok_oceGlO_ln9pS/pr_YY8KF9_U-16L/trs_GxQCPJampuy_/files/ivmpxlscxwum"
+   ],
+   [
+    "08_portfoy_487107.jpg",
+    "session_scope/ok_oceGlO_ln9pS/pr_YY8KF9_U-16L/trs_GxQCPJampuy_/files/m84qcb76fl4p"
+   ],
+   [
+    "09_son_kapak.jpg",
+    "session_scope/ok_oceGlO_ln9pS/pr_YY8KF9_U-16L/trs_GxQCPJampuy_/files/m0fah8ih7k2d"
+   ]
+  ]
+ }
+}
