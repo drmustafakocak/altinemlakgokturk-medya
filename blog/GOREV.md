@@ -41,5 +41,5 @@ Kullanıcı Dr. Mustafa Koçak. Her mesaj, bildirim ve seçenek Türkçe. Açık
    - "Sen paylaş": adres yalnızca görselde yazar, tıklanmaz.
    - "Bu hafta paylaşma"
    PushNotification: "Yeni blog yazısının hikâyesi hazır". Yanıt gelmezse paylaşma.
-3. "Sen paylaş" seçilirse hesap kilidi `hikaye/GOREV.md` başındaki gibidir: `instagram_idic-ladder`; INSTAGRAM_GET_USER_INFO ile username `altinemlakgokturk` ve id `28885078894525477` doğrulanmadan paylaşma. Görsel adresi commit kimlikli raw GitHub adresi olsun ve 200 döndüğünü kontrol et. INSTAGRAM_POST_IG_USER_MEDIA (media_type STORIES), ardından INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH. Hata olursa bir kez dene, sonra kullanıcıya görseli gönder.
+3. "Sen paylaş" seçilirse hesap kilidi `portfoy/_sablon/GOREV.md` başındaki en güncel kayıttır (21 Aralık 2026: `instagram_demob-trout`); bağlantı çalışmazsa başka hesaba geçmeden önce INSTAGRAM_GET_USER_INFO ile username `altinemlakgokturk` ve id `28885078894525477` doğrulanmadan paylaşma. Görsel adresi commit kimlikli raw GitHub adresi olsun ve 200 döndüğünü kontrol et. INSTAGRAM_POST_IG_USER_MEDIA (media_type STORIES), ardından INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH. Hata olursa bir kez dene, sonra kullanıcıya görseli gönder.
 4. `konular.json` içindeki `hikaye` listesine slug, tarih ve yöntemi yaz, commit, push.
