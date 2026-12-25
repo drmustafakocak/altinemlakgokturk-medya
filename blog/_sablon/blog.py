@@ -76,7 +76,7 @@ class P(HTMLParser):
     def handle_data(s, x): s.t.append(x)
 def denetle(b):
     h = []
-    for k in ('slug', 'baslik', 'seo_baslik', 'aciklama', 'kisa_cevap', 'kategori', 'tarih', 'guncelleme', 'icerik', 'sss', 'kaynak', 'kapak'):
+    for k in ('slug', 'baslik', 'seo_baslik', 'aciklama', 'kisa_cevap', 'kategori', 'tarih', 'guncelleme', 'icerik', 'sss', 'kaynak', 'kapak', 'linkedin'):
         if not b.get(k): h.append(f'eksik alan: {k}')
     if h: return h
     if not re.fullmatch(r'[a-z0-9-]{3,120}', b['slug']): h.append('slug biçimi')
@@ -86,6 +86,9 @@ def denetle(b):
     if not 120 <= len(b['kisa_cevap']) <= 420: h.append(f"kisa_cevap {len(b['kisa_cevap'])} karakter (120-420)")
     for k in ('tarih', 'guncelleme'):
         if not re.fullmatch(r'\d\d\.\d\d\.\d{4}', b[k]): h.append(k + ' GG.AA.YYYY olmalı')
+    if not 450 <= len(b['linkedin']) <= 1300: h.append(f"linkedin {len(b['linkedin'])} karakter (450-1300)")
+    if 'http' in b['linkedin']: h.append('linkedin metnine bağlantı yazma; site kendisi ekler')
+    if b['linkedin'].count('#') > 5: h.append('linkedin en fazla 5 hashtag')
     p = P(); p.feed(b['icerik']); h += p.h; n = len((' '.join(p.t) + ' ' + b['kisa_cevap'] + ' ' + ' '.join(x + ' ' + y for x, y in b['sss'])).split())
     if n < 520: h.append(f'metin {n} kelime (sorular dahil en az 520; doldurma cümleyle değil, eksik konuyla tamamla)')
     if p.n < 4: h.append('en az 4 H2 gerekli')
