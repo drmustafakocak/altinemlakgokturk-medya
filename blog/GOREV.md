@@ -34,12 +34,9 @@ Kullanıcı Dr. Mustafa Koçak. Her mesaj, bildirim ve seçenek Türkçe. Açık
 - Ofis adına yazılır ("ofisimiz", "ekibimiz"). Ofis telefonu 0532 464 75 19.
 - mustafakocak.net yazılarını kopyalama; aynı konu işlenecekse Göktürk ve çevresine özgü farklı bir açı seç.
 
-## Salı: hikâye
-1. `liste.json` ve `konular.json` içinden son 7 günde yayımlanan, `hikaye` listesinde olmayan yazıyı bul. Yoksa sessizce bitir. Sayfanın canlıda açıldığını doğrula.
-2. `hikaye/<slug>.jpg` görselini göster. Instagram, dışarıdan yüklenen hikâyeye tıklanabilir bağlantı çıkartması eklemeye izin vermiyor. AskUserQuestion ile sor:
-   - "Bağlantıyı ben ekleyeceğim": görseli ve kopyalanacak adresi gönder; kısa tarif: hikâyeye görseli koy, çıkartma simgesi, Bağlantı, adresi yapıştır, sarı kutunun üzerine yerleştir.
-   - "Sen paylaş": adres yalnızca görselde yazar, tıklanmaz.
-   - "Bu hafta paylaşma"
-   PushNotification: "Yeni blog yazısının hikâyesi hazır". Yanıt gelmezse paylaşma.
-3. "Sen paylaş" seçilirse hesap kilidi `portfoy/_sablon/GOREV.md` başındaki en güncel kayıttır (21 Aralık 2026: `instagram_demob-trout`); bağlantı çalışmazsa başka hesaba geçmeden önce INSTAGRAM_GET_USER_INFO ile username `altinemlakgokturk` ve id `28885078894525477` doğrulanmadan paylaşma. Görsel adresi commit kimlikli raw GitHub adresi olsun ve 200 döndüğünü kontrol et. INSTAGRAM_POST_IG_USER_MEDIA (media_type STORIES), ardından INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH. Hata olursa bir kez dene, sonra kullanıcıya görseli gönder.
-4. `konular.json` içindeki `hikaye` listesine slug, tarih ve yöntemi yaz, commit, push.
+## Salı: hikâye (25 Aralık 2026 kararı)
+Hikâyeyi Ahmet Koçak telefondan paylaşır; Instagram'a bu görevlerden paylaşım yapılmaz.
+- Site, salı 11.00'den sonraki ilk ziyarette Ahmet Bey'e kendiliğinden e-posta gönderir: hikâye görseli, yazının bağlantısı ve yapılacaklar. Koşul: yazının `tarih` alanı son 7 gün içinde ve yazı canlıda. Ayrıca onay istenmez; yazının yayın onayı yeterlidir.
+- Alıcı sitenin panelinden değişir: Yönetim, Ayarlar. E-posta adresini bu herkese açık depoya yazma.
+- Bu nedenle yayımlarken `hikaye/<slug>.jpg` mutlaka depoda olmalı ve `tarih` yayın günü olmalı.
+- Salı 12.11 görevi yalnızca denetler: siteyi bir kez açar, `/durum` içindeki `hikaye` kaydına bakar. Yeni yazı varken gönderim olmadıysa kullanıcıya görseli ve bağlantıyı gönderir.
