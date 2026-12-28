@@ -1,6 +1,6 @@
 {
- "bulten_tarihi": "21 Aralık 2026",
- "hafta": "21–27 Aralık 2026",
+ "bulten_tarihi": "28 Aralık 2026",
+ "hafta": "28 Aralık 2026 – 3 Ocak 2027",
  "portfoyler": [
   {
    "no": 488255,
@@ -65,7 +65,7 @@
    "foto": "c33f6264-68a7-4f69-a400-c196da9e7f5e.jpg",
    "danisman": "Mustafa Koçak",
    "url": "https://www.altinemlakgokturk.com/tr/ilan/satilik/daire/istanbul/kagithane/avangart-istanbulda-45-m2-terasli-31-bahce-kati-daire-489805",
-   "yeni": true,
+   "yeni": false,
    "foto_url": "https://cdnc.re-os.com/property/c33f6264-68a7-4f69-a400-c196da9e7f5e.jpg"
   },
   {
@@ -87,7 +87,7 @@
    "foto": "7dbcebc4-ffab-4e79-a97f-2829d800a65d.jpg",
    "danisman": "Kübra Söğüt",
    "url": "https://www.altinemlakgokturk.com/tr/ilan/satilik/daire/istanbul/eyupsultan/gokturk-cesmebasi-caddesinde-satilik-kiralik-ferah-ve-genis-daire-489388",
-   "yeni": true,
+   "yeni": false,
    "foto_url": "https://cdnc.re-os.com/property/7dbcebc4-ffab-4e79-a97f-2829d800a65d.png"
   },
   {
@@ -109,7 +109,7 @@
    "foto": "261a82a7-b1aa-4b16-9e9e-e763069b2522.jpg",
    "danisman": "Kübra Söğüt",
    "url": "https://www.altinemlakgokturk.com/tr/ilan/satilik/konut-alani-imarli/mugla/milas/bodrum-meselik-kuyucakta-denize-180-metre-mesafede-mustakil-villa-arsasi-489367",
-   "yeni": true,
+   "yeni": false,
    "foto_url": "https://cdnc.re-os.com/property/261a82a7-b1aa-4b16-9e9e-e763069b2522.jpg"
   },
   {
@@ -131,7 +131,7 @@
    "foto": "5385a096-e8ff-4503-bf47-4c3fdc57c462.jpg",
    "danisman": "Bilgen Hançer",
    "url": "https://www.altinemlakgokturk.com/tr/ilan/kiralik/villa/istanbul/beykoz/acerkentte-villa-yasami-ozel-havuzlu-41-489322",
-   "yeni": true,
+   "yeni": false,
    "foto_url": "https://cdnc.re-os.com/property/5385a096-e8ff-4503-bf47-4c3fdc57c462.jpg"
   },
   {
@@ -175,7 +175,7 @@
    "foto": "b013fb42-e169-40b5-a5ba-a2442863ca37.jpg",
    "danisman": "Arzu Yalçın",
    "url": "https://www.altinemlakgokturk.com/tr/ilan/satilik/daire/istanbul/arnavutkoy/arnavutkoy-tasolukta-metroya-500-m-sifir-binada-balkonlu-489073",
-   "yeni": true,
+   "yeni": false,
    "foto_url": "https://cdnc.re-os.com/property/b013fb42-e169-40b5-a5ba-a2442863ca37.jpeg"
   },
   {
@@ -491,13 +491,13 @@
    "durum": "Satılık",
    "tur": "Daire",
    "baslik": "Çamlıvadi'de 4+1 Daire",
-   "mahalle": "Hamidiye",
+   "mahalle": "Merkez",
    "ilce": "Kağıthane",
-   "fiyat": 36900000,
+   "fiyat": 39000000,
    "oda": "4+1",
    "brut": null,
    "net": 150,
-   "kat": "1",
+   "kat": "9",
    "ozellik": "Orman manzarası · Site içinde",
    "kiracili": false,
    "kira_ay": null,
